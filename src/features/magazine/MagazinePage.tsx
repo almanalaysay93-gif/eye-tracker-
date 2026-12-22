@@ -4,6 +4,7 @@ import { useTranslation } from '@shared/i18n';
 import { BookToolbar, ContentsOverlay } from './ChapterRail';
 import { MAGAZINE_SPREADS } from './config/spreads.config';
 import { useReducedMotion } from './hooks/useReducedMotion';
+import { usePhoneFlow } from './hooks/usePhoneFlow';
 import { MagazineTrack } from './MagazineTrack';
 import { BookCover } from './components/BookCover';
 import { focusSpreadHeading } from './transition/usePageTurn';
@@ -26,6 +27,7 @@ export function MagazinePage({ onNavigate }: MagazinePageProps) {
   const [zoomStep, setZoomStep] = useState(0);
 
   const { isMotionReduced } = useReducedMotion(false);
+  const flow = usePhoneFlow();
 
   useEffect(() => {
     document.title = t('magazine.pageTitle');
@@ -42,9 +44,13 @@ export function MagazinePage({ onNavigate }: MagazinePageProps) {
   }, []);
 
   const handleOpened = useCallback(() => {
+    if (flow) {
+      document.getElementById(MAGAZINE_SPREADS[0].id)?.scrollIntoView({ block: 'start' });
+      return;
+    }
     setCoverOpen(true);
     requestAnimationFrame(() => focusSpreadHeading(MAGAZINE_SPREADS[0].id));
-  }, []);
+  }, [flow]);
 
   const handlePrev = () => {
     if (!coverOpen) return;
@@ -87,8 +93,10 @@ export function MagazinePage({ onNavigate }: MagazinePageProps) {
       className="share-magazine-main"
       data-motion-reduced={isMotionReduced ? 'true' : 'false'}
       data-cover={coverOpen ? 'open' : 'closed'}
+      data-flow={flow ? 'phone' : undefined}
       style={{ '--book-zoom': ZOOM_LEVELS[zoomStep] } as React.CSSProperties}
     >
+      {flow ? null : (
       <BookToolbar
         canPrev={coverOpen}
         canNext
@@ -101,20 +109,22 @@ export function MagazinePage({ onNavigate }: MagazinePageProps) {
         onZoom={(step) => setZoomStep((z) => Math.max(0, Math.min(ZOOM_LEVELS.length - 1, z + step)))}
         onFullscreen={handleFullscreen}
       />
+      )}
 
       <div className="share-magazine-stage">
         <DeskParticles isMotionReduced={isMotionReduced} />
-        <div className="share-book-pages" inert={!coverOpen}>
+        <div className="share-book-pages" inert={!flow && !coverOpen}>
         <MagazineTrack
           activeIndex={activeIndex}
           isMotionReduced={isMotionReduced}
+          flow={flow}
           onSpreadChange={handleSpreadChange}
           onNavigate={onNavigate}
           scrollToIndexRequest={scrollRequest}
           onScrollRequestHandled={() => setScrollRequest(null)}
         />
         </div>
-        {!coverOpen ? <BookCover isMotionReduced={isMotionReduced} onOpened={handleOpened} openSignal={coverOpenSignal} closeOnMount={coverClosing} /> : null}
+        {flow || !coverOpen ? <BookCover flow={flow} isMotionReduced={isMotionReduced} onOpened={handleOpened} openSignal={coverOpenSignal} closeOnMount={coverClosing} /> : null}
       </div>
 
       {contentsOpen ? (

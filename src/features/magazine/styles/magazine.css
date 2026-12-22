@@ -1246,3 +1246,70 @@
     gap: var(--space-3);
   }
 }
+
+/* ==========================================================================
+   Phone flow (2026-12-22): the magazine is one long page with normal scroll.
+   Cover first, then every spread stacked; no flipbook, no toolbar.
+   ========================================================================== */
+@media (max-width: 599px) {
+  .share-magazine-main[data-flow='phone'] {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  [data-flow='phone'] .share-magazine-stage {
+    flex-direction: column;
+  }
+
+  [data-flow='phone'] .share-cover-stage {
+    position: relative;
+    inset: auto;
+    order: -1;
+    padding: var(--space-4) var(--space-2) 0;
+  }
+
+  [data-flow='phone'] .share-hardcover {
+    width: 100%;
+    min-height: calc(100dvh - var(--height-masthead-band) - var(--space-8));
+  }
+
+  [data-flow='phone'] .share-magazine-track {
+    flex-direction: column;
+    height: auto;
+    overflow: visible;
+    scroll-snap-type: none;
+    touch-action: auto;
+  }
+
+  [data-flow='phone'] .share-spread {
+    flex: none;
+    height: auto;
+    overflow: visible;
+    -webkit-mask-image: none;
+    mask-image: none;
+    scroll-margin-top: var(--height-masthead-band);
+  }
+
+  [data-flow='phone'] .share-page {
+    min-height: 0;
+    padding-bottom: var(--space-6);
+  }
+
+  [data-flow='phone'] .share-page__peel {
+    display: none;
+  }
+}
+
+@media (max-width: 599px) {
+  /* Phone flow shows every page at once, so ink-in reveals do not wait for an active page. */
+  [data-flow='phone'] .share-ink,
+  [data-flow='phone'] .share-ink-plate {
+    opacity: 1;
+    transform: none;
+  }
+
+  [data-flow='phone'] .share-rule-draw {
+    transform: none;
+  }
+}

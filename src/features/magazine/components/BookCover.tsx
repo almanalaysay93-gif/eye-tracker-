@@ -11,17 +11,19 @@ export interface BookCoverProps {
   readonly openSignal?: number;
   /** Swing the cover shut on mount (Prev from the first spread). */
   readonly closeOnMount?: boolean;
+  /** Phone flow: the cover is the first block of the page; a tap scrolls to spread 1. */
+  readonly flow?: boolean;
 }
 
 /** Closed hard front cover. Opening turns it about the spine, then reveals spread 1. */
-export function BookCover({ isMotionReduced, onOpened, openSignal = 0, closeOnMount = false }: BookCoverProps) {
+export function BookCover({ isMotionReduced, onOpened, openSignal = 0, closeOnMount = false, flow = false }: BookCoverProps) {
   const { t } = useTranslation();
   const coverRef = useRef<HTMLButtonElement>(null);
   const openingRef = useRef(false);
 
   useEffect(() => {
     const cover = coverRef.current;
-    if (!cover) return;
+    if (!cover || flow) return;
     cover.focus({ preventScroll: true });
     const ms = turnMs();
     if (!closeOnMount || isMotionReduced || ms <= 0) return;
@@ -45,6 +47,10 @@ export function BookCover({ isMotionReduced, onOpened, openSignal = 0, closeOnMo
 
   function open() {
     const cover = coverRef.current;
+    if (flow) {
+      onOpened();
+      return;
+    }
     if (!cover || openingRef.current) return;
     openingRef.current = true;
     const ms = turnMs();

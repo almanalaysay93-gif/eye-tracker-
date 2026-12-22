@@ -102,6 +102,8 @@ const useActiveMagazineScroll: MagazineScrollPort =
 export interface MagazineTrackProps {
   readonly activeIndex: number;
   readonly isMotionReduced: boolean;
+  /** Phone: pages stack in normal document scroll; no turns, swipes or wheel paging. */
+  readonly flow?: boolean;
   readonly onSpreadChange: (index: number) => void;
   readonly onNavigate: (path: string) => void;
   readonly onProgressRefChange?: (ref: RefObject<number>) => void;
@@ -112,6 +114,7 @@ export interface MagazineTrackProps {
 export function MagazineTrack({
   activeIndex,
   isMotionReduced,
+  flow = false,
   onSpreadChange,
   onNavigate,
   onProgressRefChange,
@@ -145,9 +148,13 @@ export function MagazineTrack({
   /** One chapter change: capture the leaving page, move the DOM at once, then play one turn. */
   const goToSpread = useCallback(
     (index: number) => {
+      const to = Math.max(0, Math.min(MAGAZINE_SPREADS.length - 1, index));
+      if (flow) {
+        document.getElementById(SPREAD_IDS[to] ?? '')?.scrollIntoView({ block: 'start' });
+        return;
+      }
       // A pending swap from a running turn lands first, so "from" is the page on screen.
       turn.flush();
-      const to = Math.max(0, Math.min(MAGAZINE_SPREADS.length - 1, index));
       const from = currentRef.current;
       if (to === from) {
         scrollToSpread(to);
@@ -157,12 +164,12 @@ export function MagazineTrack({
       // The DOM moves only when the turn's first frame covers the leaving page (no late start).
       turn.request(from, to, snapshot, () => scrollToSpread(to));
     },
-    [scrollToSpread, turn],
+    [flow, scrollToSpread, turn],
   );
 
   useEffect(() => {
     const track = trackRef.current;
-    if (!track) {
+    if (!track || flow) {
       return;
     }
     let wheelAccum = 0;
@@ -294,7 +301,7 @@ export function MagazineTrack({
       track.removeEventListener('pointermove', handleMouseMove);
       track.removeEventListener('pointercancel', handlePointerCancel);
     };
-  }, [goToSpread, scrollToSpread, turn]);
+  }, [flow, goToSpread, scrollToSpread, turn]);
 
   useEffect(() => {
     onProgressRefChange?.(progressRef);
@@ -308,6 +315,7 @@ export function MagazineTrack({
   }, [scrollToIndexRequest, goToSpread, onScrollRequestHandled]);
 
   function handleKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    if (flow) return;
     const target = event.target as HTMLElement | null;
     if (
       target &&
