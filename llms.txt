@@ -1,0 +1,24 @@
+# SHARE Eye Donation
+
+> Bilingual (English and Filipino) eye donation information and referral intake for SPMC SHARE, the organ and tissue donation program of Southern Philippines Medical Center in Davao City, Philippines.
+
+Families who have lost a loved one can learn about corneal donation and send a referral to the SPMC SHARE transplant coordinator.
+For immediate help, call the SPMC SHARE transplant coordinator at 09496836024.
+
+## Pages
+
+- [Eye donation guide](./): Six short chapters on corneal donation: condolence, why corneas matter, open-casket dignity, zero family cost and Philippine law, timing before embalming, and how to begin.
+- [Submit a referral](refer): A 9-field form (patient name, location, religion, relative name, relation, contact number, email, family consent, privacy consent) that sends one referral to the coordinator.
+
+## Key facts
+
+- No artificial cornea exists, so a human donor cornea is needed for a corneal transplant.
+- The donor family pays no fee for eye donation screening, retrieval, or coordination.
+- Corneal donation in the Philippines follows Republic Act 7170 and Republic Act 7885.
+- Corneal retrieval does not prevent an open-casket wake or funeral.
+- Referral before embalming, ideally within 12 hours, protects corneal tissue.
+- The coordinator reviews eligibility, so a family does not need to decide eligibility before referring.
+
+## Optional
+
+- [Full text](llms-full.txt): The full English text of the guide and the referral steps.
