@@ -1217,3 +1217,32 @@
 .share-cover-stage--opening .share-desk-particles {
   opacity: 0;
 }
+
+/* ==========================================================================
+   Phone fit (2026-12-22): show that a page scrolls, keep its end above the
+   toolbar, drop zoom controls, widen the cover coverline box.
+   ========================================================================== */
+@media (max-width: 599px) {
+  .share-spread {
+    -webkit-mask-image: linear-gradient(to bottom, var(--color-ink-primary) calc(100% - var(--space-12)), transparent);
+    mask-image: linear-gradient(to bottom, var(--color-ink-primary) calc(100% - var(--space-12)), transparent);
+    overscroll-behavior: contain;
+  }
+
+  .share-page {
+    padding-bottom: var(--space-12);
+  }
+
+  .share-book-bar__btn--zoom {
+    display: none;
+  }
+
+  .share-hardcover__lines {
+    max-width: 82%;
+  }
+
+  .share-hardcover__issue {
+    justify-content: center;
+    gap: var(--space-3);
+  }
+}

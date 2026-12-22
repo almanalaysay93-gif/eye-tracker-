@@ -36,10 +36,10 @@ export function BookToolbar(props: BookToolbarProps) {
           <Icon name="menu_book" size="md" />
           <span className="share-book-bar__label">{t('book.contents')}</span>
         </button>
-        <button type="button" className="share-chapter share-book-bar__btn" onClick={() => props.onZoom(-1)} disabled={!props.canZoomOut} aria-label={t('book.zoomOut')}>
+        <button type="button" className="share-chapter share-book-bar__btn share-book-bar__btn--zoom" onClick={() => props.onZoom(-1)} disabled={!props.canZoomOut} aria-label={t('book.zoomOut')}>
           <span aria-hidden="true">−</span>
         </button>
-        <button type="button" className="share-chapter share-book-bar__btn" onClick={() => props.onZoom(1)} disabled={!props.canZoomIn} aria-label={t('book.zoomIn')}>
+        <button type="button" className="share-chapter share-book-bar__btn share-book-bar__btn--zoom" onClick={() => props.onZoom(1)} disabled={!props.canZoomIn} aria-label={t('book.zoomIn')}>
           <span aria-hidden="true">+</span>
         </button>
         <button type="button" className="share-chapter share-book-bar__btn" onClick={props.onFullscreen} aria-label={t('book.fullscreen')}>

@@ -482,3 +482,22 @@
 .share-refer-sheet :is(input, textarea, select) {
   border-radius: var(--radius-print);
 }
+
+/* Phone fit (2026-12-22): one frame, tighter type and spacing */
+@media (max-width: 599px) {
+  .share-refer-main {
+    padding: var(--space-3) var(--space-2) var(--space-12);
+  }
+
+  .share-refer-sheet {
+    padding: var(--space-6) var(--space-3);
+  }
+
+  .share-refer-sheet::after {
+    display: none;
+  }
+
+  .share-refer-sheet p {
+    font-size: var(--text-control);
+  }
+}
