@@ -1,4 +1,4 @@
-import{_ as U}from"./index-C6FY6LpS.js";const ee=`
+import{_ as U}from"./index-BFGONOyo.js";const ee=`
 uniform float uProgress;
 uniform float uRadius;
 uniform float uWidth;
