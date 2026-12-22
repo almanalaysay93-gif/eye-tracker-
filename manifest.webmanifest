@@ -1,7 +1,7 @@
 {
   "name": "SHARE Eye Donation",
   "short_name": "SHARE Eye",
-  "description": "SPMC SHARE eye donation guide and family referral form, Davao City.",
+  "description": "SHARE eye donation guide and family referral form, Davao City.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

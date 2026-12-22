@@ -76,7 +76,7 @@ async function networkFirstPage(request, url) {
     return (
       (key && (await cache.match(key))) ||
       (await cache.match(BASE)) ||
-      new Response('Offline. Call SPMC SHARE at 09496836024.', {
+      new Response('Offline. Please call the SHARE coordinator.', {
         status: 503,
         headers: { 'Content-Type': 'text/plain; charset=utf-8' },
       })
