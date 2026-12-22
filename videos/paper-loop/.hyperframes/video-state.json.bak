@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "historyId": "ed1666e2-dac8-4bb7-83e0-873281f713ff",
+  "currentRevision": "9c310c79-e5ed-49af-bcab-d1bd666afc8b",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "19dc5e0731f7f881de70f1b5db5db9330db37353e3b8db56105510df93af3c9f",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\19\\19dc5e0731f7f881de70f1b5db5db9330db37353e3b8db56105510df93af3c9f"
+    },
+    "meta.json": {
+      "hash": "72777d2a9eb1cf1a2ffbe0ace7da6c8814d4ff15057e8724bc70cc020c748068",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\72\\72777d2a9eb1cf1a2ffbe0ace7da6c8814d4ff15057e8724bc70cc020c748068"
+    },
+    "package.json": {
+      "hash": "1056b1cf2d60579147c2775d166052b8040a83292db24085137bd9d6e3e5758b",
+      "content": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\10\\1056b1cf2d60579147c2775d166052b8040a83292db24085137bd9d6e3e5758b"
+    }
+  },
+  "revisions": {
+    "9c310c79-e5ed-49af-bcab-d1bd666afc8b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797915161247,
+      "endedAt": 1797915161249,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\ce\\ce96441b05bb629addd0ef8ce040e5ff13ed3a8e9de9e14601f7fecc7559260d",
+          "after": "C:\\Users\\ORGANTRANSPLANT\\.cache\\hyperframes\\history\\ed1666e2-dac8-4bb7-83e0-873281f713ff\\blobs\\19\\19dc5e0731f7f881de70f1b5db5db9330db37353e3b8db56105510df93af3c9f"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "431f07c8-934e-4170-8e61-baec3aeea1a8"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "431f07c8-934e-4170-8e61-baec3aeea1a8",
+        "scope": "project",
+        "report": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\.hyperframes\\artifacts\\checks\\431f07c8-934e-4170-8e61-baec3aeea1a8.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797910201779,
+        "contentHash": "7231920e7fe58aba987b99f11d8c96d9c3458b98f234574ba3ecd907f5eaf7ed",
+        "revision": null,
+        "inputFingerprint": "4400a68fce19cc220892ba2bbf3245fb0f1702d04e6bb273351ef54099bc5276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "d214256b-9351-4149-a701-9fbf825060d6-3"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "d214256b-9351-4149-a701-9fbf825060d6-0",
+        "image": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\.hyperframes\\artifacts\\snapshots\\2cdf1953-9e1a-463a-8b01-421f095dcc8c\\frame-00-at-0s.png",
+        "time": 0,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797910207765,
+        "contentHash": "001c9d543716f1b6c1b99e113d07a1536def698e8c9a17ba43c94df877c893bc",
+        "revision": null,
+        "inputFingerprint": "4400a68fce19cc220892ba2bbf3245fb0f1702d04e6bb273351ef54099bc5276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "d214256b-9351-4149-a701-9fbf825060d6-1",
+        "image": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\.hyperframes\\artifacts\\snapshots\\2cdf1953-9e1a-463a-8b01-421f095dcc8c\\frame-01-at-6s.png",
+        "time": 6,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797910207765,
+        "contentHash": "25f5e2f8c5b3fa0cd88f6f7060a615a2c3dd123a9564952860ff1ee3fd0b8a74",
+        "revision": null,
+        "inputFingerprint": "4400a68fce19cc220892ba2bbf3245fb0f1702d04e6bb273351ef54099bc5276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "d214256b-9351-4149-a701-9fbf825060d6-2",
+        "image": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\.hyperframes\\artifacts\\snapshots\\2cdf1953-9e1a-463a-8b01-421f095dcc8c\\frame-02-at-11.9s.png",
+        "time": 11.9,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797910207766,
+        "contentHash": "65d78ba3e01611e4be04fba5e00e5de3ce8297f37c8c877322e932d940997a5e",
+        "revision": null,
+        "inputFingerprint": "4400a68fce19cc220892ba2bbf3245fb0f1702d04e6bb273351ef54099bc5276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "d214256b-9351-4149-a701-9fbf825060d6-3",
+        "image": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\.hyperframes\\artifacts\\snapshots\\2cdf1953-9e1a-463a-8b01-421f095dcc8c\\frame-03-at-11.75s.png",
+        "time": 11.75,
+        "metadata": {
+          "width": 1280,
+          "height": 720,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797910207766,
+        "contentHash": "f5f718c4e1ee000a88caa1f7c98ce0f1f86a49217892a8416063eff293a09558",
+        "revision": null,
+        "inputFingerprint": "4400a68fce19cc220892ba2bbf3245fb0f1702d04e6bb273351ef54099bc5276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "ab24c8b2-ea72-4763-a3fb-6a03622e44c7",
+      "completedAt": 1797915173297,
+      "output": "D:\\al ai\\projects\\eye-donation-referral\\videos\\paper-loop\\out\\desk-sweep.mp4",
+      "status": "completed",
+      "revision": "9c310c79-e5ed-49af-bcab-d1bd666afc8b"
+    },
+    "retainedRevisions": [
+      "9c310c79-e5ed-49af-bcab-d1bd666afc8b"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

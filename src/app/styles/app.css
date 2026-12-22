@@ -1,0 +1,109 @@
+/* ==========================================================================
+   SHARE Eye Donation — Composition Root Shell & Route Fallback Styles
+   Zero literal colors or spacing values; tokens sourced from tokens.css.
+   ========================================================================== */
+
+.share-app-shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  background-color: var(--color-desk);
+  color: var(--color-ink-primary);
+}
+
+.share-route-status-main {
+  width: 100%;
+  min-height: var(--min-height-route-shell);
+  padding: var(--space-8) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface-paper);
+}
+
+.share-route-status-sheet {
+  width: 100%;
+  max-width: var(--width-confirmation-max);
+  background-color: var(--color-surface-white);
+  border: var(--border-hairline) solid var(--color-border-hairline);
+  border-top: var(--border-foil) solid var(--color-accent-gold-decorative);
+  border-radius: var(--radius-print);
+  box-shadow: var(--shadow-editorial-subtle);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.share-route-status__eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-accent-gold-text);
+}
+
+.share-route-status__body {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-ink-secondary);
+}
+
+.share-route-status__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.share-route-status__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-print);
+  background-color: var(--color-action-primary);
+  color: var(--color-surface-white);
+  font-weight: 600;
+  font-size: var(--text-control);
+}
+
+.share-route-status__btn:hover {
+  background-color: var(--color-action-primary-hover);
+}
+
+.share-route-status__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-print);
+  border: var(--border-hairline) solid var(--color-border-control);
+  background-color: var(--color-surface-white);
+  color: var(--color-action-primary);
+  font-weight: 600;
+  font-size: var(--text-control);
+}
+
+.share-route-status__link:hover {
+  background-color: var(--color-surface-sage);
+}
+
+@media (min-width: 768px) {
+  .share-route-status-main {
+    padding: var(--space-12) var(--space-6);
+  }
+
+  .share-route-status-sheet {
+    padding: var(--space-8);
+  }
+}

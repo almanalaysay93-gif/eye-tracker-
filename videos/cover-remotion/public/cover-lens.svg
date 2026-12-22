@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="glow" cx="0.575" cy="0.46" r="0.55">
+      <stop offset="0" stop-color="#FCFAF5"/>
+      <stop offset="0.35" stop-color="#FCFAF5"/>
+      <stop offset="1" stop-color="#145C2B" stop-opacity="0.85"/>
+    </radialGradient>
+    
+  <filter id="g" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" seed="7"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.22 0"/>
+    <feComposite operator="in" in2="SourceGraphic"/>
+  </filter>
+  </defs>
+  <rect width="400" height="500" fill="#FCFAF5"/>
+  <rect width="400" height="500" fill="url(#glow)"/>
+  <line x1="0" y1="300" x2="400" y2="180" stroke="#145C2B" stroke-width="1" stroke-opacity="0.280"/>
+  <line x1="0" y1="322" x2="400" y2="202" stroke="#145C2B" stroke-width="1" stroke-opacity="0.255"/>
+  <line x1="0" y1="344" x2="400" y2="224" stroke="#145C2B" stroke-width="1" stroke-opacity="0.230"/>
+  <line x1="0" y1="366" x2="400" y2="246" stroke="#145C2B" stroke-width="1" stroke-opacity="0.205"/>
+  <line x1="0" y1="388" x2="400" y2="268" stroke="#145C2B" stroke-width="1" stroke-opacity="0.180"/>
+  <line x1="0" y1="410" x2="400" y2="290" stroke="#145C2B" stroke-width="1" stroke-opacity="0.155"/>
+  <line x1="0" y1="432" x2="400" y2="312" stroke="#145C2B" stroke-width="1" stroke-opacity="0.130"/>
+  <line x1="0" y1="454" x2="400" y2="334" stroke="#145C2B" stroke-width="1" stroke-opacity="0.105"/>
+  <line x1="0" y1="476" x2="400" y2="356" stroke="#145C2B" stroke-width="1" stroke-opacity="0.080"/>
+  <circle cx="230" cy="230" r="18" fill="none" stroke="#145C2B" stroke-width="9.00" stroke-opacity="0.920"/>
+  <circle cx="230" cy="230" r="35" fill="none" stroke="#145C2B" stroke-width="8.65" stroke-opacity="0.885"/>
+  <circle cx="230" cy="230" r="52" fill="none" stroke="#145C2B" stroke-width="8.30" stroke-opacity="0.850"/>
+  <circle cx="230" cy="230" r="69" fill="none" stroke="#145C2B" stroke-width="7.95" stroke-opacity="0.815"/>
+  <circle cx="230" cy="230" r="86" fill="none" stroke="#145C2B" stroke-width="7.60" stroke-opacity="0.780"/>
+  <circle cx="230" cy="230" r="103" fill="none" stroke="#145C2B" stroke-width="7.25" stroke-opacity="0.745"/>
+  <circle cx="230" cy="230" r="120" fill="none" stroke="#145C2B" stroke-width="6.90" stroke-opacity="0.710"/>
+  <circle cx="230" cy="230" r="137" fill="none" stroke="#145C2B" stroke-width="6.55" stroke-opacity="0.675"/>
+  <circle cx="230" cy="230" r="154" fill="none" stroke="#145C2B" stroke-width="6.20" stroke-opacity="0.640"/>
+  <circle cx="230" cy="230" r="171" fill="none" stroke="#145C2B" stroke-width="5.85" stroke-opacity="0.605"/>
+  <circle cx="230" cy="230" r="188" fill="none" stroke="#145C2B" stroke-width="5.50" stroke-opacity="0.570"/>
+  <circle cx="230" cy="230" r="205" fill="none" stroke="#145C2B" stroke-width="5.15" stroke-opacity="0.535"/>
+  <circle cx="230" cy="230" r="222" fill="none" stroke="#145C2B" stroke-width="4.80" stroke-opacity="0.500"/>
+  <circle cx="230" cy="230" r="239" fill="none" stroke="#145C2B" stroke-width="4.45" stroke-opacity="0.465"/>
+  <circle cx="230" cy="230" r="256" fill="none" stroke="#145C2B" stroke-width="4.10" stroke-opacity="0.430"/>
+  <circle cx="230" cy="230" r="273" fill="none" stroke="#145C2B" stroke-width="3.75" stroke-opacity="0.395"/>
+  <circle cx="230" cy="230" r="290" fill="none" stroke="#145C2B" stroke-width="3.40" stroke-opacity="0.360"/>
+  <circle cx="230" cy="230" r="307" fill="none" stroke="#145C2B" stroke-width="3.05" stroke-opacity="0.325"/>
+  <circle cx="230" cy="230" r="324" fill="none" stroke="#145C2B" stroke-width="2.70" stroke-opacity="0.290"/>
+  <circle cx="230" cy="230" r="341" fill="none" stroke="#145C2B" stroke-width="2.35" stroke-opacity="0.255"/>
+  <circle cx="230" cy="230" r="358" fill="none" stroke="#145C2B" stroke-width="2.00" stroke-opacity="0.220"/>
+  <circle cx="230" cy="230" r="375" fill="none" stroke="#145C2B" stroke-width="1.65" stroke-opacity="0.185"/>
+  <circle cx="230" cy="230" r="10" fill="#FCFAF5"/>
+  <rect width="400" height="500" fill="#145C2B" filter="url(#g)"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "SHARE Eye Donation",
+  "short_name": "SHARE Eye",
+  "description": "SHARE eye donation guide and family referral form, Davao City.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAFBF9",
+  "theme_color": "#1F6F71",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

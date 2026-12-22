@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1280, height=720" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Desk light sweep, v1.2 (FR024): 4.5 s, plays once, ends on a still desk. */
+      :root { --desk: #1e2a22; --light: rgba(243, 230, 200, 0.16); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1280px; height: 720px; overflow: hidden; background: var(--desk); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; background: var(--desk); }
+      #grain { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.22; mix-blend-mode: overlay; }
+      #vignette { position: absolute; inset: 0;
+        background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.38) 100%); }
+      #sweep { position: absolute; top: -20%; left: 0; width: 560px; height: 140%;
+        background: linear-gradient(100deg, rgba(243,230,200,0) 0%, var(--light) 48%, rgba(255,250,235,0.22) 52%, rgba(243,230,200,0) 100%);
+        filter: blur(18px); transform: translateX(-700px) skewX(-8deg); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="4.5" data-width="1280" data-height="720"
+      data-layout-allow-overflow data-layout-allow-overlap>
+      <svg id="grain" class="clip" data-start="0" data-duration="4.5" data-track-index="0" viewBox="0 0 1280 720" preserveAspectRatio="none">
+        <filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+        <rect width="1280" height="720" filter="url(#g)" />
+      </svg>
+      <div id="sweep" class="clip" data-start="0" data-duration="4.5" data-track-index="1"></div>
+      <div id="vignette" class="clip" data-start="0" data-duration="4.5" data-track-index="2"></div>
+    </div>
+    <script>
+      // Plays once: the light crosses the desk and leaves it before 4.2 s; the last frames are still.
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo('#sweep', { x: -700 }, { x: 1500, duration: 4.0, ease: 'power2.inOut' }, 0.1);
+      tl.set({}, {}, 4.5);
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = tl;
+    </script>
+  </body>
+</html>

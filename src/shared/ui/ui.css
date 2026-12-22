@@ -1,0 +1,767 @@
+/* ==========================================================================
+   SHARE Eye Donation — Shared UI Primitives Stylesheet
+   Zero literal colors or spacing values; tokens sourced from tokens.css.
+   ========================================================================== */
+
+.share-icon {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.share-icon--sm {
+  width: var(--size-icon-sm);
+  height: var(--size-icon-sm);
+}
+
+.share-icon--md {
+  width: var(--size-icon-md);
+  height: var(--size-icon-md);
+}
+
+.share-icon--lg {
+  width: var(--size-icon-lg);
+  height: var(--size-icon-lg);
+}
+
+/* Skip Link */
+.share-skip-link {
+  position: fixed;
+  top: var(--offset-skip-hidden);
+  left: var(--space-4);
+  z-index: var(--z-skip-link);
+  min-height: var(--touch-target-min);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-print);
+  background-color: var(--color-action-primary);
+  color: var(--color-surface-white);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--text-control);
+  line-height: var(--leading-button);
+  display: inline-flex;
+  align-items: center;
+  box-shadow: var(--shadow-editorial-subtle);
+  transition: top var(--duration-ui-fast) var(--ease-editorial);
+}
+
+.share-skip-link:focus {
+  top: var(--space-3);
+}
+
+/* SEC-MAST-1 Masthead band (all routes) */
+.share-topbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-topbar);
+  width: 100%;
+  /* Glass masthead: see-through tint plus blur. Solid fallback where blur is unsupported. */
+  background-color: var(--glass-tint-header-solid);
+  color: var(--color-ink-on-band);
+  border-bottom: var(--rule-hair) solid var(--color-frame);
+}
+
+.share-topbar__inner {
+  max-width: var(--width-spread-max);
+  min-height: var(--height-masthead-band);
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.share-topbar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--touch-target-min);
+  color: var(--color-ink-on-band);
+  margin-inline-end: auto;
+}
+
+.share-topbar__nameplate {
+  font-family: var(--font-display);
+  font-size: var(--text-nameplate);
+  font-weight: var(--weight-display-strong);
+  letter-spacing: var(--tracking-nameplate);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.share-topbar__issue {
+  display: none;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.share-topbar__issue-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: var(--font-sans);
+  font-size: var(--text-issue-line);
+  font-weight: var(--weight-text-strong);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  line-height: var(--leading-caption);
+}
+
+.share-topbar__dateline {
+  font-weight: 400;
+}
+
+.share-topbar__actions {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.share-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding-inline: var(--space-2);
+  border: var(--rule-hair) solid currentColor;
+  border-radius: var(--radius-print);
+  background-color: transparent;
+  color: inherit;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-text-strong);
+  line-height: var(--leading-button);
+}
+
+.share-lang-toggle__item--active {
+  text-decoration: underline;
+  text-decoration-thickness: var(--rule-medium);
+  text-underline-offset: var(--space-1);
+}
+
+.share-lang-toggle__sep {
+  opacity: 0.6;
+}
+
+.share-topbar__hotline,
+.share-topbar__refer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding-inline: var(--space-3);
+  border: var(--rule-hair) solid currentColor;
+  border-radius: var(--radius-print);
+  color: inherit;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-text-strong);
+  line-height: var(--leading-button);
+  white-space: nowrap;
+  transition: transform var(--duration-ui-fast) var(--ease-editorial);
+}
+
+.share-topbar__hotline:hover,
+.share-topbar__refer:hover {
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+
+.share-topbar__refer {
+  background-color: var(--color-page);
+  border-color: var(--color-page);
+  color: var(--color-action-primary);
+}
+
+.share-topbar__hotline:active,
+.share-topbar__refer:active,
+.share-lang-toggle:active {
+  transform: scale(var(--scale-press));
+}
+
+.share-topbar :focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-ink-on-band);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.share-topbar__menu-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--touch-target-min);
+  height: var(--touch-target-min);
+  border: var(--rule-hair) solid currentColor;
+  border-radius: var(--radius-print);
+  color: inherit;
+  background: transparent;
+}
+
+/* CMP-MODAL mobile menu sheet */
+.share-topbar__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-topbar);
+  background-color: var(--color-desk);
+  opacity: 0.6;
+}
+
+.share-topbar__sheet {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--z-skip-link);
+  width: var(--width-mobile-menu-sheet);
+  max-width: 100%;
+  padding: var(--space-6) var(--space-4);
+  background-color: var(--color-page);
+  color: var(--color-ink-primary);
+  border-left: var(--rule-heavy) solid var(--color-frame);
+  box-shadow: var(--shadow-page-strong);
+  animation: share-sheet-in var(--duration-ink-in) var(--ease-editorial);
+}
+
+.share-topbar__sheet :focus-visible {
+  outline-color: var(--color-accent-gold-text);
+}
+
+.share-topbar__sheet-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-3);
+}
+
+.share-topbar__sheet .share-topbar__refer {
+  background-color: var(--color-action-primary);
+  border-color: var(--color-action-primary);
+  color: var(--color-ink-on-band);
+}
+
+.share-topbar__sheet-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--touch-target-min);
+  border: var(--rule-hair) solid var(--color-ink-primary);
+  border-radius: var(--radius-print);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-text-strong);
+}
+
+@keyframes share-sheet-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Seals on cream roundels (CMP-NAV, AC-2) */
+.share-seal {
+  --seal-size: var(--size-seal-masthead-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: var(--seal-size);
+  height: var(--seal-size);
+  padding: var(--pad-roundel);
+  border-radius: var(--radius-roundel);
+  background-color: var(--color-roundel);
+  position: relative;
+  top: var(--offset-seal-optical);
+}
+
+.share-seal picture {
+  display: contents;
+}
+
+.share-seal__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.share-seal--share .share-seal__img {
+  border-radius: var(--radius-roundel);
+}
+
+.share-seal--issue { --seal-size: var(--size-seal-issue); }
+.share-seal--publisher { --seal-size: var(--size-seal-publisher); }
+.share-seal--folio { --seal-size: var(--size-seal-folio); top: 0; }
+.share-seal--colophon { --seal-size: var(--size-seal-colophon); top: 0; }
+.share-seal--refer { --seal-size: var(--size-seal-refer); top: 0; }
+
+.share-numeric {
+  font-variant-numeric: var(--numeric-figures) lining-nums;
+}
+
+/* Primary & Secondary Action Buttons */
+.share-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--touch-target-min);
+  min-height: var(--height-cta-primary);
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-print);
+  font-family: var(--font-sans);
+  font-size: var(--text-control);
+  font-weight: var(--weight-text-strong);
+  line-height: var(--leading-button);
+  text-align: center;
+  transition:
+    background-color var(--duration-ui-fast) var(--ease-editorial),
+    border-color var(--duration-ui-fast) var(--ease-editorial),
+    color var(--duration-ui-fast) var(--ease-editorial),
+    transform var(--duration-ui-fast) var(--ease-editorial);
+}
+
+.share-btn:active:not(:disabled) {
+  transform: scale(var(--scale-press));
+}
+
+.share-btn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-accent-gold-text);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.share-btn--lg {
+  min-height: var(--height-cta-confirmation);
+  padding: var(--space-4) var(--space-6);
+}
+
+.share-btn--full {
+  width: 100%;
+}
+
+.share-btn--primary {
+  background-color: var(--color-action-primary);
+  color: var(--color-surface-white);
+  border: var(--border-hairline) solid var(--color-action-primary);
+}
+
+.share-btn--primary:hover {
+  background-color: var(--color-action-primary-hover);
+  border-color: var(--color-action-primary-hover);
+}
+
+.share-btn--primary:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+
+.share-btn--outlined {
+  background-color: var(--color-surface-white);
+  color: var(--color-action-primary);
+  border: var(--border-foil) solid var(--color-action-primary);
+}
+
+.share-btn--outlined:hover {
+  background-color: var(--color-surface-sage);
+  color: var(--color-action-primary-hover);
+}
+
+.share-btn--quiet {
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-3);
+  background-color: transparent;
+  color: var(--color-action-primary);
+  border: var(--border-hairline) solid transparent;
+}
+
+.share-btn--quiet:hover {
+  background-color: var(--color-surface-sage);
+}
+
+.share-btn__content {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+/* Offline Connectivity Banner */
+.share-offline-banner {
+  width: 100%;
+  background-color: var(--color-accent-gold-tint);
+  border-bottom: var(--border-hairline) solid var(--color-border-hairline);
+  color: var(--color-ink-primary);
+}
+
+.share-offline-banner__inner {
+  max-width: var(--width-spread-max);
+  margin-inline: auto;
+  padding: var(--space-2) var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.share-offline-banner__icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--color-accent-gold-text);
+}
+
+.share-offline-banner__text {
+  flex: 1;
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  color: var(--color-ink-primary);
+}
+
+.share-offline-banner__sync {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-print);
+  border: var(--border-hairline) solid var(--color-border-control);
+  background-color: var(--color-surface-white);
+  color: var(--color-action-primary);
+  font-size: var(--text-caption);
+  font-weight: 600;
+}
+
+/* CMP-BTN-S secondary print button (hotline, links) */
+.share-btn-s {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding: var(--space-2) var(--space-4);
+  border: var(--rule-hair) solid var(--color-ink-primary);
+  border-radius: var(--radius-print);
+  background: transparent;
+  color: var(--color-ink-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-control);
+  font-weight: var(--weight-text-strong);
+  line-height: var(--leading-button);
+  transition: transform var(--duration-ui-fast) var(--ease-editorial);
+}
+
+.share-btn-s:hover {
+  text-decoration: underline;
+  text-underline-offset: var(--space-1);
+}
+
+.share-btn-s:active {
+  transform: scale(var(--scale-press));
+}
+
+.share-btn-s:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-accent-gold-text);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.share-btn-s--on-band {
+  border-color: var(--color-ink-on-band);
+  color: var(--color-ink-on-band);
+}
+
+.share-btn-s--on-band:focus-visible {
+  outline-color: var(--color-ink-on-band);
+}
+
+@media (min-width: 768px) {
+  .share-topbar__inner {
+    padding-inline: var(--space-6);
+    gap: var(--space-4);
+  }
+
+  .share-seal--masthead { --seal-size: var(--size-seal-masthead); }
+
+  .share-topbar__issue,
+  .share-topbar__actions {
+    display: inline-flex;
+  }
+
+  .share-topbar__menu-trigger,
+  .share-topbar__sheet,
+  .share-topbar__backdrop {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .share-topbar__issue-text,
+  .share-topbar__hotline-prefix {
+    display: none;
+  }
+}
+
+/* ---- v1.2 glass control (FR017 to FR019, C013) ----
+   The only backdrop-filter rule in src. Text colour is fixed per surface:
+   ink on paper glass, cream on masthead glass, white on primary glass. */
+.share-btn,
+.share-btn-s,
+.share-chapter,
+.share-lang-toggle,
+.share-topbar__hotline,
+.share-topbar__refer,
+.share-topbar__menu-trigger,
+.share-topbar__sheet-close,
+.share-refer__draft-clear,
+.share-contents__thumb {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  box-shadow: inset 0 1px 0 var(--glass-edge), var(--glass-shadow);
+}
+
+/* Paper glass: ink text over cream. */
+.share-btn--outlined,
+.share-btn--quiet,
+.share-btn-s,
+.share-chapter,
+.share-topbar__sheet-close {
+  background-color: var(--glass-tint-on-paper);
+  border-color: var(--glass-border-on-paper);
+}
+
+.share-btn--outlined:hover,
+.share-btn--quiet:hover,
+.share-btn-s:hover,
+.share-chapter:hover,
+.share-topbar__sheet-close:hover,
+.share-refer__draft-clear:hover {
+  background-color: var(--glass-tint-on-paper-hover);
+}
+
+.share-chapter {
+  border: var(--rule-hair) solid var(--glass-border-on-paper);
+}
+
+/* Masthead glass: cream text over the green band. */
+.share-lang-toggle,
+.share-topbar__hotline,
+.share-topbar__menu-trigger,
+.share-btn-s--on-band {
+  background-color: var(--glass-tint-on-masthead);
+  border-color: var(--glass-edge-on-masthead);
+  color: var(--color-ink-on-band);
+  box-shadow: inset 0 1px 0 var(--glass-edge-on-masthead), var(--glass-shadow);
+}
+
+.share-lang-toggle:hover,
+.share-topbar__hotline:hover,
+.share-topbar__menu-trigger:hover,
+.share-btn-s--on-band:hover {
+  background-color: var(--glass-tint-on-masthead-hover);
+}
+
+/* Primary glass: the one strongest tint (Von Restorff). */
+.share-btn--primary,
+.share-topbar__sheet .share-topbar__refer {
+  background-color: var(--glass-tint-primary);
+  border-color: var(--glass-tint-primary);
+  color: var(--color-surface-white);
+}
+
+.share-btn--primary:hover,
+.share-topbar__sheet .share-topbar__refer:hover {
+  background-color: var(--glass-tint-primary-hover);
+}
+
+.share-topbar__refer {
+  background-color: var(--glass-tint-refer);
+  border-color: var(--glass-tint-refer);
+  color: var(--color-surface-white);
+}
+
+.share-btn:focus-visible,
+.share-btn-s:focus-visible,
+.share-chapter:focus-visible,
+.share-refer__draft-clear:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color-on-paper);
+  outline-offset: var(--focus-ring-offset);
+}
+
+.share-topbar :focus-visible,
+.share-btn-s--on-band:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color-on-masthead);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* Sheen and ripple layers sit under the label inside the isolated control. */
+.share-glass__sheen,
+.share-glass__ripple {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.share-glass__sheen {
+  inset: 0;
+  width: 60%;
+  background-image: var(--glass-sheen);
+  transform: translateX(-120%);
+}
+
+.share-glass__ripple {
+  border-radius: var(--radius-roundel);
+  background-color: var(--glass-ripple);
+  transform: scale(0);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .share-btn--outlined,
+  .share-btn--quiet,
+  .share-btn-s,
+  .share-chapter,
+  .share-topbar__sheet-close,
+  .share-refer__draft-clear {
+    background-color: var(--glass-fallback-paper);
+  }
+
+  .share-lang-toggle,
+  .share-topbar__hotline,
+  .share-topbar__menu-trigger,
+  .share-btn-s--on-band {
+    background-color: var(--glass-fallback-masthead);
+  }
+
+  .share-btn--primary,
+  .share-topbar__sheet .share-topbar__refer {
+    background-color: var(--glass-fallback-primary);
+  }
+}
+
+/* Desk particles: gold motes and hue glows in the margins behind the book. */
+.share-desk-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Full-window variant for plain pages (referral, thank-you). */
+.share-desk-particles--fixed {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .share-topbar {
+    background-color: var(--glass-tint-header);
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+    backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  }
+}
+
+@media (max-width: 599px) {
+  .share-topbar__nameplate {
+    font-size: var(--text-control);
+    white-space: nowrap;
+  }
+}
+
+/* Raised glass bars, not flat. */
+.share-topbar {
+  background-image: var(--gradient-bar-sheen);
+  box-shadow: var(--shadow-header);
+}
+
+/* All titles: bold, with a gold glimmer that sweeps across the text colour. */
+/* :not(#_) lifts specificity over each page's own title weight rule. */
+h1:not(#_),
+h2:not(#_),
+.share-topbar__nameplate:not(#_),
+.share-hardcover__title:not(#_),
+.share-headline__lead:not(#_),
+.share-headline__bold:not(#_) {
+  font-weight: var(--weight-mag-bold);
+}
+
+h1,
+h2,
+.share-topbar__nameplate,
+.share-hardcover__title,
+.share-headline__lead,
+.share-headline__bold {
+  background-image: linear-gradient(110deg, currentColor 0%, currentColor 42%, var(--color-title-glint) 50%, currentColor 58%, currentColor 100%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* Text clip paints only inside the box: pad it so tight line-heights keep descenders (g, y, p). */
+  padding-block: var(--glimmer-pad-top) var(--glimmer-pad-bottom);
+  margin-block: calc(var(--glimmer-pad-top) * -1) calc(var(--glimmer-pad-bottom) * -1);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  animation: share-title-glimmer var(--dur-title-glimmer) ease-in-out infinite;
+}
+
+/* Two-colour headlines: each part glimmers in its own colour, so the parent stays plain. */
+h2.share-headline {
+  background-image: none;
+  -webkit-text-fill-color: currentColor;
+  animation: none;
+}
+
+@keyframes share-title-glimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  55%,
+  100% {
+    background-position: -50% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  h1,
+  h2,
+  .share-topbar__nameplate,
+  .share-hardcover__title,
+  .share-headline__lead,
+  .share-headline__bold {
+    animation: none;
+  }
+}
+
+/* Narrow phones: keep both seals, the title and the menu button on one row. */
+@media (max-width: 399px) {
+  .share-topbar__inner {
+    gap: var(--space-2);
+    padding-inline: var(--space-2);
+  }
+
+  .share-topbar__brand {
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  .share-topbar__nameplate {
+    letter-spacing: var(--tracking-eyebrow);
+  }
+
+  .share-topbar__menu-trigger {
+    flex-shrink: 0;
+  }
+}

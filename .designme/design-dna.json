@@ -1,0 +1,31 @@
+{
+  "release": "TD-2.0.0",
+  "identity": "The SHARE Quarterly: one printed hospital magazine issue",
+  "vibe": ["dignified", "warm", "tactile print", "editorial confidence", "hopeful", "not clinical"],
+  "surfaces": {
+    "desk": "--color-desk",
+    "page": "--color-page",
+    "band": "--color-ink-band",
+    "ledgerField": "--color-ledger-field",
+    "frame": "--color-frame hair rule inset by --frame-inset",
+    "grain": "--texture-grain at --opacity-grain"
+  },
+  "type": {
+    "display": "--font-display (Cormorant Garamond), weight --weight-display-strong",
+    "text": "--font-sans (Plus Jakarta Sans)",
+    "scale": ["--text-coverline", "--text-stat-giant", "--text-nameplate", "--text-pullquote", "--text-h1", "--text-h2", "--text-h3", "--text-body-magazine", "--text-caption-print", "--text-issue-line"],
+    "figures": "--numeric-figures plus lining-nums"
+  },
+  "grid": { "desktop": "--grid-columns (12) at 1024 px", "tablet": "--grid-columns-tablet (6) at 768 px", "mobile": "1 column", "gutter": "--grid-gutter" },
+  "spreadGrids": {
+    "spread-01": "coverlines 1-5, plate 6-12, body and refs strip",
+    "spread-02": "full green field, numeral 1-6, text and lens 7-12",
+    "spread-03": "lead 2-7, plate 8-12, pull quote 1-12",
+    "spread-04": "ledger rows: label 1-3, body 4-12",
+    "spread-05": "3 x 4-column steps on a heavy rule, hotline box 1-6",
+    "spread-06": "dedication 1-8, colophon 9-12"
+  },
+  "marks": { "seals": ["public/brand/share-seal", "public/brand/spmc-seal"], "roundel": "--color-roundel with --pad-roundel" },
+  "plates": ["public/plates/cover-lens.svg", "public/plates/still-window.svg", "public/plates/cornea-line.svg", "public/plates/grain.svg"],
+  "banned": ["pause button", "01-06 counters", "3D tilt", "parallax", "floating pages", "glimmer sweep", "autoplay video", "pills", "24/7 claims"]
+}

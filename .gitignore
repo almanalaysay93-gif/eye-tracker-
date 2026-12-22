@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+dist*/
+sourcemaps/
+*.zip
+
+# Local run artifacts
+.secureme/
+reports/
+*.log
+
+# Backend source holds coordinator emails, never public
+apps-script/Code.gs
+
+# Files that name coordinator emails or the live endpoint (kept local, not public)
+BUILD_BRIEF.md
+HANDOFF_OPUS_5_5.md
+ORCHESTRATOR.md
+PRODUCT.md
+REFERENCES.md
+apps-script/README.md
+architecture-rules.json
+architecture.md
+constitution.md
+plan.md
+planning-review.md
+project_context.md
+rendering-decision.md
+research/FEATURE_APPROACHES.md
+research/FEATURE_REVIEWS.md
+scripts/prerender.mjs
+spec.md
+tests/integration/appsScript.test.ts

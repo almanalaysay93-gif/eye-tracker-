@@ -1,0 +1,15 @@
+{
+  "release": "TD-2.0.0",
+  "engine": "CSS transitions for MO-1 to MO-7. Three.js for MO-8 only, dynamic import from src/features/magazine/webgl/**",
+  "motions": [
+    { "id": "MO-1", "name": "Ink-in", "selector": ".share-spread--active .share-ink", "duration": "--duration-ink-in", "stagger": "--stagger-ink-in (max 4 via --ink-order)", "props": ["opacity", "transform"], "reduced": "instant" },
+    { "id": "MO-2", "name": "Rule draw", "selector": ".share-spread--active .share-rule-draw, .share-timing__rule", "duration": "--duration-rule-draw", "props": ["transform scaleX/scaleY"], "reduced": "instant" },
+    { "id": "MO-3", "name": "Plate ink", "selector": ".share-spread--active .share-ink-plate", "duration": "--duration-plate-ink", "props": ["opacity"], "reduced": "instant" },
+    { "id": "MO-4", "name": "Active chapter", "selector": ".share-chapter--active::after", "duration": "--duration-ui-fast", "props": ["transform scaleX"], "reduced": "instant" },
+    { "id": "MO-5", "name": "Press and hover", "selector": ".share-btn, .share-btn-s, .share-chapter, masthead links", "duration": "--duration-ui-fast", "props": ["transform scale(--scale-press)"], "reduced": "--scale-press 1" },
+    { "id": "MO-6", "name": "Sheet open", "selector": ".share-topbar__sheet", "duration": "--duration-ink-in", "props": ["transform", "opacity"], "reduced": "instant" },
+    { "id": "MO-7", "name": "Spread turn", "selector": ".share-magazine-track", "mechanism": "scrollTo smooth, scroll-snap x mandatory", "reduced": "behavior auto" },
+    { "id": "MO-8", "name": "Lens turn", "file": "src/features/magazine/webgl/CorneaLens.ts", "trigger": "spread-02 active, after window load and idle", "duration": "--duration-lens-turn", "angle": "--angle-lens-turn", "stop": "rAF loop ends at progress 1, stop() on inactive, dispose() on unmount", "reduced": "not loaded, PLATE-CORNEA poster" }
+  ],
+  "forbidden": ["ScrollTrigger", "infinite loops", "page tilt", "parallax", "video"]
+}

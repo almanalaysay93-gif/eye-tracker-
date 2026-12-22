@@ -1,0 +1,205 @@
+{
+  "agent": "planner-griller",
+  "date": "2026-12-22",
+  "project": "SHARE Eye Donation (D:/al ai/projects/eye-donation-referral)",
+  "goal": "Make the whole site read as a rich printed editorial magazine (not floating 3D pages) that guides families and clinicians through corneal donation and drives referrals to /refer and the 09496836024 hotline.",
+  "audience": ["Bereaved families in Davao region (EN/FIL)", "Ward nurses and physicians who make referrals", "SPMC SHARE coordinators"],
+  "oneClaim": "One donor's corneas can restore sight to two people, and SHARE makes the referral simple and dignified.",
+  "vibe": ["dignified", "warm", "tactile print", "editorial confidence", "hopeful, not clinical"],
+  "userFeedbackVerbatim": [
+    "its still looks so flat ... use the /designme use all the agents and use the logos from share and spmc from my drive",
+    "i dont want 3d parallax magazine pages i want the entire site to look like a magazine page put the buttons at the top remove the pause motion button",
+    "magazine theme using hyperframes, remotion and three.js; removed 01-06 page counters"
+  ],
+  "flatnessDiagnosis": [
+    {"id": "F1", "finding": "One uniform cream tone (--color-page #FCFAF5) on a near-identical desk (#FAFBF9). Figure and ground have almost no value contrast, so the page edge, spine and stacked-edge shadows disappear."},
+    {"id": "F2", "finding": "No colour blocking. Forest green #145C2B is used only for buttons and small type. No spread has a solid green or gold field, so the eye has no anchor."},
+    {"id": "F3", "finding": "No imagery. Apart from the spread-01 cover loop and a paper-texture loop, all six spreads are text only. Magazines read as magazines through photography and plates."},
+    {"id": "F4", "finding": "Display type is too small and too light for print. --text-h1 caps at 4.5rem in Cormorant at normal weight, with no oversized coverline, no tight negative tracking and no weight contrast against Plus Jakarta."},
+    {"id": "F5", "finding": "Grid monotony. Five of six spreads use the same 2 ruled columns plus drop cap. No full-bleed, no asymmetric 12-col grid, no sidebar, no pull quote breaking the column, no caption system."},
+    {"id": "F6", "finding": "No masthead. The header is a utility bar. There is no nameplate, issue line, dateline or institutional seal, which are the strongest print cues."},
+    {"id": "F7", "finding": "Shadows are low-opacity (0.05 to 0.20) and the spine gradient is subtle, so the 'object' reads as a web card, not paper."},
+    {"id": "F8", "finding": "No print texture: no paper grain/halftone, no ink rules of varying weight, no folio badges, no registration or colophon details."},
+    {"id": "F9", "finding": "Both institutional logos are absent, so the page lacks authority marks that a hospital publication always carries."}
+  ],
+  "directions": [
+    {
+      "id": "D1",
+      "name": "The SHARE Quarterly (National Geographic x Monocle)",
+      "summary": "Bold institutional magazine. Masthead nameplate with a forest-green band, gold hairline frame borrowed from the NatGeo yellow border but in antique gold, full-bleed duotone (green/cream) photographic plates on alternating spreads, 12-col asymmetric grid, oversized Cormorant coverlines at weight 600, Monocle-style sans sidebars and numbered fact boxes in Plus Jakarta.",
+      "material": "Uncoated matte stock with fine grain, solid green ink fields, gold foil hairlines.",
+      "strength": "Highest contrast fix for F1-F6. Authority and hope together.",
+      "risk": "Needs real or generated duotone imagery. Must keep green fields AA with white text (#145C2B on #FFF = 7.9:1, passes)."
+    },
+    {
+      "id": "D2",
+      "name": "Kinfolk Quiet",
+      "summary": "Minimal luxury lifestyle magazine. Vast white space, tiny sans captions, one large still-life plate per spread, thin rules only.",
+      "material": "Bright white coated stock, soft natural light photography.",
+      "strength": "Calm, dignified for grief context.",
+      "risk": "Fixes F3 only. Will still read flat to this user. Rejected as primary."
+    },
+    {
+      "id": "D3",
+      "name": "Apartamento Scrapbook",
+      "summary": "Collage of photo prints, tape, handwritten annotations, mixed paper colours.",
+      "material": "Mixed stocks, tape, pinned prints.",
+      "strength": "Very tactile, not flat.",
+      "risk": "Too casual for a hospital donation service and for bereaved families. Clutter conflicts with DP13 and Hick's Law. Rejected."
+    }
+  ],
+  "recommendedDirection": "D1",
+  "recommendationReason": "D1 attacks every flatness finding with value contrast (green fields vs cream), imagery, scale, grid variety, a masthead and the two seals, while staying a flat printed page (no 3D floating pages), which the user explicitly asked for.",
+  "visualStyle": {
+    "primary": "editorial-print-magazine",
+    "secondary": "duotone-photographic-plates",
+    "requested": true,
+    "reason": "User asked that the entire site look like a magazine page and complained it looks flat. Print editorial is the brand-aligned style. Duotone plates add imagery while staying inside the green/gold palette.",
+    "material": "Matte uncoated paper with subtle grain overlay (CSS/SVG noise from tokens), solid forest-green ink bands, antique-gold foil hairlines and rules, deeper page shadow and a visible page edge against a darker desk tone.",
+    "motionGrammar": "Print-like and restrained: ink-in reveals (opacity + 8-16px translate, 240-400ms, ease-out), rule draw-ons, duotone plates fade from paper tone to full ink on enter. Chapter change is a page turn implied by a horizontal slide of the whole spread, no 3D tilt, no parallax floating pages. Reduced motion: instant swaps, static posters.",
+    "heroBeat": "Spread 01 is a true magazine cover: masthead 'SHARE' nameplate with 'Eye Donation Issue' issue line and Davao dateline, SPMC + SHARE seals in the masthead corner, a full-height duotone eye/light plate (Remotion cover loop re-graded to duotone), oversized coverline 'Give the gift of sight' and 2-3 coverlines with page refs, primary CTA 'Refer a donor' plus hotline.",
+    "antiSlop": [
+      "No 3D parallax floating pages or tilted cards",
+      "No pause motion button",
+      "No 01-06 page counters",
+      "No glassmorphism, neon, purple gradients or glow",
+      "No random italic word in headlines (DP03)",
+      "No fake stats or fake testimonials; every number must be sourced",
+      "No stock clip-art eyes or emoji",
+      "No more than one drop cap per spread",
+      "No identical layout on two consecutive spreads",
+      "No logo distortion, recolouring or cropping of the seals",
+      "No coordinator emails in client code"
+    ]
+  },
+  "logoUsage": {
+    "assets": {
+      "share": {"path": "D:/al ai/projects/LOGO/share_logo.png", "description": "Circular seal: royal-blue ring with red uppercase text 'HUMAN ADVOCATE AND RETRIEVAL EFFORT / SOUTHERN PHILIPPINES MEDICAL CENTER', thin green outer stroke, white centre with a lime-green kidney/heart leaf shape, maroon and blue swooshes forming a heart with a cupped blue hand, small SPMC seal inside, 'SHARE' in green. Multicolour, about 400x400."},
+      "spmc": {"path": "D:/al ai/projects/LOGO/spmc_logo.png", "description": "Tall seal on transparent background: red torch flame, black serif 'REPUBLIC OF THE PHILIPPINES / DEPARTMENT OF HEALTH / DAVAO CITY', gold winged caduceus, green ring with red 'SOUTHERN PHILIPPINES MEDICAL CENTER', 1917-2017 centenary, PH flag swoosh, orange building, gold '100 Years'. About 615x815."}
+    },
+    "rules": [
+      "Use full-colour seals unmodified on cream or white only. Never place them on the green band without a cream roundel behind them.",
+      "Both seals are busy and multicolour, so use them small and framed, never as large decoration.",
+      "Clear space at least 25% of seal width. Minimum display size 40px (SHARE) and 36px wide (SPMC) so text ring stays recognizable.",
+      "Export optimized copies to public/brand/share-seal.webp and public/brand/spmc-seal.webp (plus PNG fallback) at 1x and 2x. Keep CSP self-only.",
+      "Alt text: 'SPMC SHARE seal' and 'Southern Philippines Medical Center seal'."
+    ],
+    "placements": [
+      {"where": "Masthead (header, all routes)", "how": "SHARE seal at left of the nameplate (48-56px desktop, 40px mobile). SPMC seal at right end of the issue line (44px). Nameplate wordmark set in Cormorant 600 caps on the green band."},
+      {"where": "Cover spread 01", "how": "Seal pair 'Published by SPMC SHARE' cluster in the cover top corner, like a publisher mark."},
+      {"where": "Folio badges (running foot of each spread)", "how": "Small SHARE seal (24-28px is too small for text, so use it decorative with alt empty and pair with text 'SPMC SHARE') next to the running foot; this replaces the removed 01-06 counters with chapter names, not numbers."},
+      {"where": "Colophon (spread 06 and /thank-you)", "how": "Both seals side by side at 72-96px with publisher text, address in Davao City, hotline 09496836024, and 'A publication of SPMC SHARE, Department of Health'."},
+      {"where": "/refer form header", "how": "Small seal pair beside the form masthead to add trust at the point of action."}
+    ]
+  },
+  "duration": "n/a (website)",
+  "aspect": "responsive 320-1440+",
+  "resolution": "n/a",
+  "tech": "Vite 6 + React 19 + vanilla token CSS. Changes stay in src/styles/tokens.css (new tokens) and src/features/magazine/styles/magazine.css plus spread components.",
+  "audio": {"voice": false, "music": false, "sfx": false, "bpm": null},
+  "motionSkillPacks": [
+    {"pack": "iart-ai/motion-design-skills", "requested": false, "needed": true, "reason": "Editorial ink-in and rule draw-on grammar for web UI, owned by motion agent. Smallest useful set."},
+    {"pack": "remotion", "requested": true, "needed": true, "reason": "Re-render cover-loop as duotone green/cream plate. Supporting loop only."},
+    {"pack": "hyperframes", "requested": true, "needed": true, "reason": "Re-render paper-loop as darker desk plus grain; optional duotone plate loops for spreads 03 and 05."},
+    {"pack": "threejs / img2threejs", "requested": true, "needed": false, "reason": "User earlier asked for three.js, but the latest feedback rejects 3D pages. Three.js would add cost and risk for little print value. Recommend skip unless the user confirms (Q3)."},
+    {"pack": "gsap", "requested": false, "needed": false, "reason": "CSS transitions and the existing scroll hook are enough."}
+  ],
+  "production": {
+    "deliverable": "website",
+    "profile": "standard",
+    "finalRenderer": "web (Vite build, BASE_PATH=/eye-tracker-/)",
+    "specialists": {
+      "remotion-agent": {"mode": "contribute", "reason": "Duotone cover plate loop (mp4/webm/jpg poster)."},
+      "hyperframes-agent": {"mode": "contribute", "reason": "Desk/paper grain loop and optional plate loops."},
+      "motionmaxxing-agent": {"mode": "review", "reason": "Check motion grammar stays print-like and reduced-motion parity."},
+      "open-3d-agent": {"mode": "skip", "reason": "No 3D in this direction."},
+      "parallax-background-agent": {"mode": "skip", "reason": "User rejected parallax pages."}
+    }
+  },
+  "optionalAgents": {
+    "hairline-agent": {"requested": false, "needed": false, "recommendation": "skip", "reason": "Hairline is for interactive pointer-responsive line figures. A single static line diagram of the eye/cornea for spread 02 could use it, but a static SVG is simpler. Ask only if user wants an interactive anatomy figure."},
+    "opus5-videos-agent": {"requested": false, "needed": false, "recommendation": "skip", "reason": "Not a renderer and the loops are already defined."},
+    "ui-ux-pro-max-agent": {"requested": false, "needed": true, "recommendation": "run", "reason": "UI-containing work: masthead nav, chapter buttons, form, 44px targets, AA. Run local search for editorial magazine patterns and accessibility."},
+    "img2threejs-agent": {"requested": false, "needed": false, "recommendation": "skip", "reason": "No 2D object to reconstruct into Three.js, and 3D conflicts with the flat print direction."}
+  },
+  "layoutPlan": [
+    {"spread": "spread-01 sanctuary-cover", "layout": "Cover: green masthead band, full-height duotone plate right 7/12, coverlines left 5/12, seal pair publisher mark."},
+    {"spread": "spread-02 editorial-pull-stat", "layout": "Solid forest-green full-bleed field, giant gold-text stat in Cormorant 600 (sourced number only), white body on green, static cornea line diagram."},
+    {"spread": "spread-03 dignity-folio", "layout": "Cream, single wide column with large pull quote breaking the column, duotone portrait-free still-life plate (hands, light), caption system."},
+    {"spread": "spread-04 legal-ledger", "layout": "Monocle-style ruled table/ledger on gold-tint #FBF6EA field, numbered sidebar facts, tabular nums."},
+    {"spread": "spread-05 timely-sequence", "layout": "Horizontal timeline strip with heavy ink rules, step numbers in gold text, hotline call-out box in green."},
+    {"spread": "spread-06 closing-dedication", "layout": "Colophon/back page: dedication in large serif, both seals, publisher block, refer CTA and hotline."}
+  ],
+  "tokenAdditions": [
+    "--color-desk (darker sage or deep green-grey, eg #DCE5DE or #1E2A22 desk for higher figure/ground)",
+    "--color-ink-band (= --color-action-primary) and --color-ink-on-band (#FFFFFF)",
+    "--text-coverline clamp(3.5rem, 9vw, 8rem), --weight-display-strong 600, --tracking-display -0.02em",
+    "--text-nameplate, --text-issue-line, --text-caption-print",
+    "--rule-heavy 3px, --rule-medium 1.5px, --rule-hair 1px",
+    "--shadow-page-strong (opacity 0.18-0.30)",
+    "--texture-grain (SVG noise data URI, local, CSP safe)",
+    "--size-seal-masthead, --size-seal-folio, --size-seal-colophon",
+    "--grid-columns 12, --grid-gutter"
+  ],
+  "designPrinciples": {
+    "DP01": "No 'new' or decorative pills. Keep only the real 'Hotline 24/7' status if true (Q4).",
+    "DP02": "Running head keeps SHARE · EYE DONATION once. Remove repeated chapter labels where the heading already says it.",
+    "DP03": "Coverlines use one coherent style. No random single italic word.",
+    "DP04": "No monospace. Tabular nums on stats and hotline via font-variant-numeric.",
+    "DP05": "All new values as tokens in tokens.css. lint:tokens must pass.",
+    "DP06": "Show the real service: the /refer form, the hotline and the real referral steps. Plates are illustrative and labelled as such. No fabricated patient photos.",
+    "DP07": "Cover plate and spread-02 stat get the largest area.",
+    "DP08": "Spacing scale defines column groups. Rules separate sections, not boxes.",
+    "DP09": "Headline: 'Give the gift of sight: refer an eye donor to SPMC SHARE' style, specific to corneal donation in Davao.",
+    "DP10": "One primary CTA per spread (Refer a donor). Hotline is secondary tel: link.",
+    "DP11": "Antique gold #B68938 decorative and #8C651F text are the only accent.",
+    "DP12": "Keep the existing Icon set (Material Symbols). No emoji.",
+    "DP13": "Remove the botanical radial blobs if they do not serve hierarchy. Grain only at low opacity.",
+    "DP14": "Callout boxes: inner radius = outer minus padding, default 0 radius for print feel.",
+    "DP15": "Verify white on #145C2B (about 7.9:1), #8C651F on cream (about 5:1), ink on gold tint, text on duotone plates (use scrim tokens).",
+    "DP16": "Coverline max 12ch, text-wrap balance, check 320/768/1024/1440.",
+    "DP17": "Optically align seals with nameplate cap height.",
+    "DP18": "Tabular nums for stats, hotline, steps.",
+    "DP19": "Posters (jpg) reserve plate area while video loads. Form keeps pending state.",
+    "DP20": "Ink-in reveals and button press feedback only. Reduced-motion static equivalents."
+  },
+  "uxLaws": {
+    "fitts": "Chapter buttons at top keep 44px min height. Primary CTA large on every spread. Hotline tel: target 44px.",
+    "hick": "Max 6 chapter buttons plus 1 primary CTA. Coverlines limited to 3.",
+    "jakob": "Masthead/nav pattern familiar from news and magazine sites. Logo left links home.",
+    "miller": "Each spread carries one idea and at most 3-5 facts.",
+    "tesler": "Form complexity stays on SHARE side. Hotline offered as the zero-effort path.",
+    "aestheticUsability": "Rich print look increases trust for a sensitive service.",
+    "doherty": "Posters show instantly. Spread change under 400ms. No blocking on video.",
+    "peakEnd": "Peak at spread-02 green stat field. End at colophon with seals and a warm dedication and the thank-you page.",
+    "serialPosition": "Refer CTA on first spread and last spread. Hotline in masthead and colophon.",
+    "vonRestorff": "The single solid-green spread and the gold primary CTA stand out.",
+    "pareto": "Effort goes to masthead, cover, green stat spread and colophon, which carry most perception change.",
+    "occam": "No Three.js. CSS plus two video loops.",
+    "postel": "Form accepts varied phone formats (09xx, +63). Bilingual EN/FIL switch tolerant.",
+    "zeigarnik": "Chapter buttons show the active chapter state (not numbers) so users see progress through the issue."
+  },
+  "constraints": [
+    "No coordinator emails in client code",
+    "CSP self-only (Google Fonts allowed); seals and grain served locally",
+    "lint:tokens forbids hardcoded colours/spacing outside tokens.css",
+    "Free-only tools",
+    "prefers-reduced-motion support",
+    "WCAG AA, 44px targets",
+    "No 3D parallax floating pages, no pause button, chapter buttons stay at top, no 01-06 counters"
+  ],
+  "verification": [
+    "tsc, lint, lint:architecture, lint:tokens, vite build with BASE_PATH=/eye-tracker-/",
+    "Chromium screenshots at 320, 390, 768, 1024, 1440 for each spread, /refer, /thank-you",
+    "Contrast check on green band, gold text and text over plates",
+    "Reduced-motion screenshot pass",
+    "Side-by-side before/after flatness review against F1-F9"
+  ],
+  "openQuestions": [
+    {"id": "Q1", "question": "Imagery source for the duotone plates: generate abstract plates locally (light through a lens, hands, clouds over Davao) with code/HyperFrames, or do you have real SPMC SHARE photos you can share?", "recommendedDefault": "Code-generated abstract duotone plates, no people, no patients."},
+    {"id": "Q2", "question": "May the masthead use a solid forest-green band with a white 'SHARE' nameplate (seals on cream roundels), replacing the current light header?", "recommendedDefault": "Yes, green band masthead."},
+    {"id": "Q3", "question": "Drop Three.js entirely for this pass, since the print look needs no 3D?", "recommendedDefault": "Yes, drop Three.js. Keep Remotion and HyperFrames for supporting loops only."},
+    {"id": "Q4", "question": "Which real number can we print as the big spread-02 stat, and is the hotline 24/7?", "recommendedDefault": "Use the generic fact 'one donor can restore sight to two people' with no invented local figure, and print the hotline without a 24/7 claim."}
+  ],
+  "status": "draft-awaiting-approval"
+}
