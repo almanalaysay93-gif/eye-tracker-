@@ -44,7 +44,7 @@ export function PrivacyPage({ onNavigate }: PrivacyPageProps) {
         </p>
         <p className="share-route-status__body">{t('privacy.intro')}</p>
         {SECTIONS.map((section) => (
-          <section key={section.title} className="share-privacy__section">
+          <section key={section.title} data-paper="" className="share-privacy__section">
             <h2>{t(section.title)}</h2>
             <p className="share-route-status__body">{t(section.body)}</p>
           </section>

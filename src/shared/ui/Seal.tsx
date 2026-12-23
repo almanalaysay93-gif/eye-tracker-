@@ -16,18 +16,17 @@ const INTRINSIC: Record<SealName, { readonly width: number; readonly height: num
   spmc: { width: 91, height: 120 },
 };
 
-/** Official seal on a cream roundel. Seal pixels are never recoloured (AC-2). */
+/** Official seal with no backing. Seal pixels are never recoloured (AC-2). */
 export function Seal({ name, alt, size, className }: SealProps) {
   const base = withBase(`/brand/${name}-seal`);
   const dims = INTRINSIC[name];
   return (
     <span className={['share-seal', `share-seal--${size}`, `share-seal--${name}`, className ?? ''].filter(Boolean).join(' ')}>
       <picture>
-        <source type="image/webp" srcSet={`${base}.webp 1x, ${base}@2x.webp 2x`} />
+        <source type="image/webp" srcSet={`${base}@2x.webp`} />
         <img
           className="share-seal__img"
-          src={`${base}.png`}
-          srcSet={`${base}.png 1x, ${base}@2x.png 2x`}
+          src={`${base}@2x.png`}
           width={dims.width}
           height={dims.height}
           alt={alt}

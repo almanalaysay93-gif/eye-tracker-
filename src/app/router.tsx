@@ -4,6 +4,8 @@ import {
   Suspense,
   useCallback,
   useEffect,
+  useLayoutEffect,
+  useRef,
   useState,
   type ComponentType,
   type ErrorInfo,
@@ -20,9 +22,11 @@ import {
 import { useTranslation } from '@shared/i18n';
 import { Icon } from '@shared/ui';
 import { AppShell } from './AppShell';
+import { createRouteTransition, focusRouteTarget } from './transitionManager';
 
 type MagazineModuleProps = {
   readonly onNavigate: (path: string) => void;
+  readonly restoreScroll?: boolean;
 };
 
 type ConfirmationModuleProps = {
@@ -213,6 +217,10 @@ export function AppRouter() {
     typeof window !== 'undefined' ? normalizePath(stripBase(window.location.pathname)) : '/',
   );
   const [confirmationState, setConfirmationState] = useState<ConfirmationState | null>(null);
+  const [leaving, setLeaving] = useState(false);
+  const [fromHistory, setFromHistory] = useState(false);
+  const transitionRef = useRef(createRouteTransition());
+  const firstRender = useRef(true);
 
   useEffect(() => {
     if (typeof window === 'undefined') {
@@ -220,7 +228,15 @@ export function AppRouter() {
     }
 
     const handlePopState = () => {
-      setCurrentPath(normalizePath(stripBase(window.location.pathname)));
+      const next = normalizePath(stripBase(window.location.pathname));
+      transitionRef.current.run(
+        () => {
+          setLeaving(false);
+          setFromHistory(true);
+          setCurrentPath(next);
+        },
+        () => setLeaving(true),
+      );
     };
 
     window.addEventListener('popstate', handlePopState);
@@ -239,10 +255,33 @@ export function AppRouter() {
 
     if (typeof window !== 'undefined' && normalizePath(stripBase(window.location.pathname)) !== normalized) {
       window.history.pushState(null, '', withBase(normalized));
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      // PT-1 to PT-3: fade the current page out, then swap the route.
+      transitionRef.current.run(
+        () => {
+          setLeaving(false);
+          setFromHistory(false);
+          setCurrentPath(normalized);
+        },
+        () => setLeaving(true),
+      );
+      return;
     }
     setCurrentPath(normalized);
   }, []);
+
+  useEffect(() => () => transitionRef.current.cancel(), []);
+
+  useLayoutEffect(() => {
+    if (firstRender.current) {
+      firstRender.current = false;
+      return undefined;
+    }
+    // Runs after the old page unmounted, so the home page saved its scroll position first.
+    if (!fromHistory) window.scrollTo({ top: 0, behavior: 'auto' });
+    return focusRouteTarget(currentPath);
+    // fromHistory is read for the same navigation that changed currentPath.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentPath]);
 
   useEffect(() => {
     if (currentPath !== '/refer') {
@@ -257,7 +296,7 @@ export function AppRouter() {
 
   let routeElement: ReactNode;
   if (currentPath === '/') {
-    routeElement = <LazyMagazinePage onNavigate={navigate} />;
+    routeElement = <LazyMagazinePage onNavigate={navigate} restoreScroll={fromHistory} />;
   } else if (currentPath === '/refer') {
     routeElement = <LazyReferralPage onNavigate={navigate} />;
   } else if (currentPath === '/privacy') {
@@ -273,7 +312,9 @@ export function AppRouter() {
   return (
     <AppShell currentPath={currentPath} onNavigate={navigate}>
       <RouteErrorBoundary telemetry={telemetry}>
-        <Suspense fallback={<RouteLoadingFallback />}>{routeElement}</Suspense>
+        <div key={currentPath} className="share-route" data-leaving={leaving ? 'true' : undefined}>
+          <Suspense fallback={<RouteLoadingFallback />}>{routeElement}</Suspense>
+        </div>
       </RouteErrorBoundary>
     </AppShell>
   );

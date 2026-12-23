@@ -1,0 +1,1 @@
+ffmpeg -loglevel error -y -i folio-1440-2.png -i folio-1440-5.png -i folio-1440-7.png -filter_complex '[0:v]crop=740:850:700:50[a];[1:v]crop=740:850:0:50[b];[2:v]crop=740:850:0:50[c];[a][b][c]hstack=inputs=3,scale=1250:-1' folio.png

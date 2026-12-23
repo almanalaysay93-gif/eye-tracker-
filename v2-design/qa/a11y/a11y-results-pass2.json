@@ -1,0 +1,182 @@
+{
+ "390": {
+  "sweep": {
+   "scene-s1": {
+    "best": {
+     "i": 0,
+     "n": 5,
+     "minR": 5.25,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s2": {
+    "best": {
+     "i": 6,
+     "n": 6,
+     "minR": 5.25,
+     "fails": []
+    },
+    "fadeSteps": 1,
+    "steps": 13
+   },
+   "scene-s3": {
+    "best": {
+     "i": 7,
+     "n": 7,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s4": {
+    "best": {
+     "i": 4,
+     "n": 5,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s5": {
+    "best": {
+     "i": 4,
+     "n": 4,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s6": {
+    "best": {
+     "i": 0,
+     "n": 4,
+     "minR": 5.88,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s7": {
+    "best": {
+     "i": 5,
+     "n": 5,
+     "minR": 4.87,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 12
+   }
+  },
+  "skip": {
+   "t": "Skip to main content",
+   "top": 12,
+   "visible": true
+  },
+  "link": [
+   68,
+   53
+  ],
+  "fil": {
+   "html": "fil",
+   "scenes": [
+    "fil"
+   ],
+   "h1": "Ibigay ang regalo ng paningin"
+  }
+ },
+ "1440": {
+  "sweep": {
+   "scene-s1": {
+    "best": {
+     "i": 2,
+     "n": 5,
+     "minR": 5.25,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s2": {
+    "best": {
+     "i": 6,
+     "n": 6,
+     "minR": 5.24,
+     "fails": []
+    },
+    "fadeSteps": 3,
+    "steps": 13
+   },
+   "scene-s3": {
+    "best": {
+     "i": 7,
+     "n": 7,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 4,
+    "steps": 13
+   },
+   "scene-s4": {
+    "best": {
+     "i": 7,
+     "n": 11,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 4,
+    "steps": 13
+   },
+   "scene-s5": {
+    "best": {
+     "i": 6,
+     "n": 4,
+     "minR": 13.68,
+     "fails": []
+    },
+    "fadeSteps": 3,
+    "steps": 13
+   },
+   "scene-s6": {
+    "best": {
+     "i": 0,
+     "n": 4,
+     "minR": 5.88,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   },
+   "scene-s7": {
+    "best": {
+     "i": 2,
+     "n": 5,
+     "minR": 4.87,
+     "fails": []
+    },
+    "fadeSteps": 0,
+    "steps": 13
+   }
+  },
+  "skip": {
+   "t": "Skip to main content",
+   "top": 12,
+   "visible": true
+  },
+  "link": [
+   67,
+   52
+  ],
+  "fil": {
+   "html": "fil",
+   "scenes": [
+    "fil"
+   ],
+   "h1": "Ibigay ang regalo ng paningin"
+  }
+ }
+}

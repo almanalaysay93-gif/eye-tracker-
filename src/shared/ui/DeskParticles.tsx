@@ -39,7 +39,7 @@ export function DeskParticles({ isMotionReduced, fixed = false }: { readonly isM
     const read = (name: string) => css.getPropertyValue(name).trim();
     const goldSoft = read('--color-particle-gold-soft');
     const goldClear = read('--color-particle-gold-clear');
-    const hues = (['gold', 'teal', 'rose'] as const).map((hue) => ({
+    const hues = (['gold'] as const).map((hue) => ({
       color: read(`--color-desk-glow-${hue}`),
       clear: read(`--color-desk-glow-${hue}-clear`),
     }));

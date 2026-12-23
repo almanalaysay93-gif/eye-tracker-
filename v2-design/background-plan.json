@@ -1,0 +1,12 @@
+{
+  "theme": "light newsprint, no dark background",
+  "layers": [
+    {"id":"bg-paper","depth":0,"speed":0.0,"content":"warm newsprint fill #f4efe3 with CSS noise grain (SVG feTurbulence, opacity 0.06)"},
+    {"id":"bg-halftone","depth":1,"speed":0.15,"content":"radial-gradient dot halftone in forest #2f5d3a at opacity 0.08, 6px pitch"},
+    {"id":"bg-columns","depth":2,"speed":0.3,"content":"faint newspaper column rules and headline blocks, #1d1b18 at opacity 0.05"},
+    {"id":"fg-paper-cuts","depth":3,"speed":0.5,"content":"cutout leaves and sampaguita from the element set, low count"}
+  ],
+  "motion": {"driver":"scroll, single rAF loop","transform":"translate3d only","reduced_motion":"layers static"},
+  "contrast": "body text keeps 4.5:1 or better on every layer stack",
+  "budget": {"layers_max":4,"no_video":true}
+}

@@ -54,10 +54,10 @@
   top: 0;
   z-index: var(--z-topbar);
   width: 100%;
-  /* Glass masthead: see-through tint plus blur. Solid fallback where blur is unsupported. */
-  background-color: var(--glass-tint-header-solid);
+  background: var(--newsprint-texture), var(--newsprint);
   color: var(--color-ink-on-band);
-  border-bottom: var(--rule-hair) solid var(--color-frame);
+  border-bottom: var(--newsprint-rule) double var(--newsprint-ink);
+  box-shadow: var(--paper-lift);
 }
 
 .share-topbar__inner {
@@ -272,11 +272,9 @@
   flex-shrink: 0;
   width: var(--seal-size);
   height: var(--seal-size);
-  padding: var(--pad-roundel);
-  border-radius: var(--radius-roundel);
-  background-color: var(--color-roundel);
+  background: transparent;
   position: relative;
-  top: var(--offset-seal-optical);
+  top: 0;
 }
 
 .share-seal picture {
@@ -290,7 +288,7 @@
 }
 
 .share-seal--share .share-seal__img {
-  border-radius: var(--radius-roundel);
+  clip-path: circle(47.6% at 50% 50%);
 }
 
 .share-seal--issue { --seal-size: var(--size-seal-issue); }
@@ -665,32 +663,10 @@
   z-index: 0;
 }
 
-@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .share-topbar {
-    background-color: var(--glass-tint-header);
-    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
-    backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
-  }
-}
-
-@media (max-width: 599px) {
-  .share-topbar__nameplate {
-    font-size: var(--text-control);
-    white-space: nowrap;
-  }
-}
-
-/* Raised glass bars, not flat. */
-.share-topbar {
-  background-image: var(--gradient-bar-sheen);
-  box-shadow: var(--shadow-header);
-}
-
 /* All titles: bold, with a gold glimmer that sweeps across the text colour. */
 /* :not(#_) lifts specificity over each page's own title weight rule. */
 h1:not(#_),
 h2:not(#_),
-.share-topbar__nameplate:not(#_),
 .share-hardcover__title:not(#_),
 .share-headline__lead:not(#_),
 .share-headline__bold:not(#_) {
@@ -699,7 +675,6 @@ h2:not(#_),
 
 h1,
 h2,
-.share-topbar__nameplate,
 .share-hardcover__title,
 .share-headline__lead,
 .share-headline__bold {
@@ -737,7 +712,6 @@ h2.share-headline {
 @media (prefers-reduced-motion: reduce) {
   h1,
   h2,
-  .share-topbar__nameplate,
   .share-hardcover__title,
   .share-headline__lead,
   .share-headline__bold {
@@ -757,11 +731,82 @@ h2.share-headline {
     min-width: 0;
   }
 
-  .share-topbar__nameplate {
-    letter-spacing: var(--tracking-eyebrow);
-  }
+
 
   .share-topbar__menu-trigger {
     flex-shrink: 0;
   }
+}
+
+/* Printed masthead with a separate gold title slip and torn lower edge. */
+.share-topbar::before, .share-topbar::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset-inline: 0;
+}
+.share-topbar::before {
+  inset-block: 0;
+  background: var(--masthead-dots);
+  mask-image: linear-gradient(90deg, black, transparent 20%, transparent 80%, black);
+}
+.share-topbar::after {
+  top: 100%;
+  height: var(--space-2);
+  translate: 0 var(--newsprint-rule);
+  background: var(--paper-tab);
+  clip-path: polygon(0 0, 100% 0, 100% 45%, 94% 70%, 89% 32%, 81% 66%, 73% 39%, 67% 81%, 56% 30%, 43% 65%, 31% 38%, 24% 75%, 13% 40%, 5% 68%, 0 45%);
+}
+.share-topbar__nameplate {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  white-space: nowrap;
+  color: var(--color-ink-deep);
+  font-weight: var(--weight-mag-bold);
+}
+.share-topbar__wordmark {
+  position: relative;
+  isolation: isolate;
+  padding: var(--space-1) var(--space-3);
+  color: var(--newsprint-ink);
+  rotate: -2deg;
+}
+.share-topbar__wordmark::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--masthead-gold);
+  mask: var(--paper-tear) center / 100% 100% no-repeat;
+}
+.share-topbar__inner :is(.share-lang-toggle,.share-topbar__refer,.share-topbar__menu-trigger) {
+  backdrop-filter: none;
+  border: 0;
+  border-radius: 0;
+  background: var(--color-ink-deep);
+  color: var(--color-surface-white);
+  box-shadow: var(--shadow-torn-edge);
+}
+.share-topbar__inner .share-lang-toggle {
+  background: transparent;
+  color: var(--color-ink-deep);
+  box-shadow: none;
+}
+.share-topbar__inner .share-topbar__refer { rotate: -1deg; padding-inline: var(--space-4); }
+.share-topbar__inner .share-topbar__refer:hover { background: var(--color-action-primary); }
+.share-topbar__brand { gap: var(--space-2); }
+.share-seal--spmc { width: calc(var(--seal-size) * .78); }
+@media (width < 768px) {
+  .share-topbar__nameplate { font-size: var(--masthead-type-mobile); gap: var(--space-2); }
+  .share-topbar__wordmark { padding-inline: var(--space-2); }
+}
+@media (width < 500px) {
+  .share-topbar__nameplate { flex-direction: column; align-items: start; gap: var(--space-1); }
+  .share-topbar__wordmark { font-size: 1.24em; }
+}
+@media (min-width: 768px) and (max-width: 960px) {
+  .share-seal--masthead { --seal-size: var(--space-16); }
+  .share-topbar__inner { padding-inline: var(--space-3); gap: var(--space-2); }
 }

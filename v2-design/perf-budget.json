@@ -1,0 +1,9 @@
+{
+  "initialJsGzipBytes": 250000,
+  "lcpMsExclusive": 2500,
+  "clsExclusive": 0.1,
+  "fieldInpMsExclusive": 200,
+  "targetFps": 60,
+  "eyeTrianglesExclusive": 20000,
+  "maxDpr": 2
+}

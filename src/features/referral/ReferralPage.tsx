@@ -19,7 +19,7 @@ import {
   type RequiredReferralFieldName,
 } from '@shared/domain';
 import { useTranslation, type TranslationKey, type ValidationErrorKey } from '@shared/i18n';
-import { GlimmerButton, Icon, Seal, DeskParticles } from '@shared/ui';
+import { DeskParticles, GlimmerButton, Icon, Seal } from '@shared/ui';
 import { ReferralCheckboxField, ReferralTextField } from './components/ReferralField';
 import { useReferralDraft } from './hooks/useReferralDraft';
 import { useReferralSubmit } from './hooks/useReferralSubmit';
@@ -172,7 +172,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
           <p className="share-refer__subtitle">{t('refer.subtitle')}</p>
         </header>
 
-        <p className="share-refer__reassurance">
+        <p data-paper="" className="share-refer__reassurance">
           <Icon name="info" size="sm" />
           <span>{t('refer.reassuranceBanner')}</span>
         </p>
@@ -186,6 +186,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
             {progress.groupStatuses.map((done, index) => (
               <li
                 key={index}
+                data-paper=""
                 className={`share-refer__progress-step${done ? ' share-refer__progress-step--done' : ''}`}
                 aria-current={!done && progress.groupStatuses.indexOf(false) === index ? 'step' : undefined}
               >
@@ -201,14 +202,14 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
         </div>
 
         {showRestored ? (
-          <div className="share-refer__notice" role="status">
+          <div data-paper="" className="share-refer__notice" role="status">
             <Icon name="info" size="sm" />
             <span>{t('refer.draft.restored')}</span>
           </div>
         ) : null}
 
         {!connectivity.isOnline ? (
-          <div className="share-refer__notice share-refer__notice--offline" role="status" aria-live="polite">
+          <div data-paper="" className="share-refer__notice share-refer__notice--offline" role="status" aria-live="polite">
             <Icon name="info" size="sm" />
             <span>{t('refer.offline.notice')}</span>
           </div>
@@ -217,7 +218,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
         {summaryVisible && errorFields.length > 0 && submitCount > 0 ? (
           <div
             ref={errorSummaryRef}
-            className="share-refer__error-summary"
+            data-paper="" className="share-refer__error-summary"
             role="alert"
             tabIndex={-1}
             aria-labelledby="refer-error-summary-title"
@@ -243,7 +244,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
           aria-busy={isSubmitting}
           onSubmit={handleSubmit(onValid, onInvalid)}
         >
-          <fieldset className="share-refer__group" disabled={isSubmitting}>
+          <fieldset data-paper="" className="share-refer__group" disabled={isSubmitting}>
             <legend className="share-refer__group-title">
               <span className="share-refer__group-index tabular-nums" aria-hidden="true">1</span>
               {t('refer.group1.title')}
@@ -281,7 +282,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
             />
           </fieldset>
 
-          <fieldset className="share-refer__group" disabled={isSubmitting}>
+          <fieldset data-paper="" className="share-refer__group" disabled={isSubmitting}>
             <legend className="share-refer__group-title">
               <span className="share-refer__group-index tabular-nums" aria-hidden="true">2</span>
               {t('refer.group2.title')}
@@ -333,7 +334,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
             />
           </fieldset>
 
-          <fieldset className="share-refer__group" disabled={isSubmitting}>
+          <fieldset data-paper="" className="share-refer__group" disabled={isSubmitting}>
             <legend className="share-refer__group-title">
               <span className="share-refer__group-index tabular-nums" aria-hidden="true">3</span>
               {t('refer.group3.title')}
@@ -353,7 +354,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
                 validate: (v) => validatePrivacyConsent(v) ?? true,
               })}
             />
-            <p className="share-refer__privacy">
+            <p data-paper="" className="share-refer__privacy">
               {t('refer.privacy.notice')}{' '}
               <a
                 href={withBase('/privacy')}
@@ -378,7 +379,7 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
           {submission.phase === 'error' ? (
             <div
               ref={networkErrorRef}
-              className="share-refer__network-error"
+              data-paper="" className="share-refer__network-error"
               role="alert"
               tabIndex={-1}
             >

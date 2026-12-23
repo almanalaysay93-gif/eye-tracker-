@@ -1,0 +1,281 @@
+/* The two sheets sit behind the content. Only the sheets move under form fields. */
+body [data-paper] {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  perspective: var(--perspective-stage);
+  overflow-wrap: anywhere;
+}
+[data-paper]::before, [data-paper]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -2;
+  transform-origin: center;
+}
+[data-paper]::before {
+  background: var(--color-ink-deep);
+  transform: translate3d(var(--space-1), var(--space-1), 0) rotate(-0.55deg);
+  box-shadow: var(--paper-lift);
+}
+[data-paper]::after {
+  z-index: -1;
+  background: var(--surface-plate);
+  border-top: var(--border-foil) solid var(--color-ink-deep);
+  box-shadow: var(--shadow-editorial-subtle);
+}
+[data-paper]:nth-child(even)::before {
+  background: var(--masthead-gold);
+  rotate: 1deg;
+}
+body .pc-myths, body .pc-steps, body .share-confirm__steps-list { gap: var(--space-6); }
+body .pc-myth > div { padding: var(--space-4); gap: var(--space-2); }
+body .pc-myth__claim .pc-body {
+  font: var(--weight-display-strong) var(--text-h3)/var(--leading-h3) var(--font-display);
+  color: var(--color-ink-deep-strong);
+}
+body .pc-myth strong, .paper-index, body .share-refer__group-index,
+body .share-confirm__step-badge, body .share-refer__progress-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: start;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  background: var(--paper-tab);
+  color: var(--color-ink-deep-strong);
+  font: 700 var(--text-caption)/var(--leading-caption) var(--font-sans);
+  letter-spacing: var(--tracking-eyebrow);
+  border: 0;
+  border-radius: 0;
+  rotate: -2deg;
+  box-shadow: var(--shadow-torn-edge);
+}
+body .pc-myth__fact {
+  background: var(--color-surface-sage);
+  border: 0;
+  border-top: var(--border-foil) solid var(--color-ink-deep);
+  box-shadow: var(--shadow-editorial-subtle);
+}
+body .pc-myth__fact strong, body .share-refer__progress-step--done .share-refer__progress-dot,
+body .share-confirm__step-badge {
+  color: var(--color-surface-white);
+  background: var(--color-ink-deep);
+  rotate: 1deg;
+}
+.paper-index { margin-bottom: var(--space-2); }
+body .pc-contents__list { display: grid; gap: var(--space-3); }
+body .pc-contents__link { padding: var(--space-2) var(--space-3); }
+body .pc-contents__link[aria-current="true"]::after,
+body .share-refer__progress-step[aria-current="step"]::after,
+body .share-confirm__ref-box::after { background: var(--color-surface-sage); border-color: var(--decor-gold); }
+body .share-refer__group, body .share-refer__group + .share-refer__group,
+body .share-confirm__step-item, body .share-privacy__section {
+  padding: var(--space-4);
+  border: 0;
+}
+body .share-privacy__section { margin-block: var(--space-6); }
+body .share-refer__progress-step { padding: var(--space-2); border: 0; }
+body .share-refer__progress-step--done::after { border-color: var(--color-brand-green); }
+body .share-refer__progress-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+body .share-refer__progress-text { max-width: 100%; }
+
+/* Local view timelines also work inside the scrollable Contents panel. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-paper]::before, [data-paper]::after, .pc-myth__fact, .paper-index {
+      animation: paper-back linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+    [data-paper]::after { animation-name: paper-face; }
+    .pc-myth__fact, .paper-index { animation-name: paper-front; }
+    [data-paper]:focus-within::before, [data-paper]:focus-within::after { animation: none; }
+  }
+}
+@keyframes paper-back {
+  from { transform: translate3d(var(--space-1), var(--paper-depth), calc(-1 * var(--paper-depth))) rotateX(var(--paper-tilt)) rotate(-1deg); }
+  to { transform: translate3d(var(--space-1), calc(-1 * var(--space-2)), calc(-1 * var(--paper-depth))) rotateX(calc(-1 * var(--paper-tilt))) rotate(-0.25deg); }
+}
+@keyframes paper-face {
+  from { transform: translateY(var(--space-1)) rotateX(var(--paper-tilt)); }
+  to { transform: translateY(calc(-1 * var(--space-1))) rotateX(calc(-1 * var(--paper-tilt))); }
+}
+@keyframes paper-front {
+  from { transform: translate3d(0, calc(-1 * var(--space-2)), var(--paper-depth)) rotateX(calc(-1 * var(--paper-tilt))); }
+  to { transform: translate3d(0, var(--space-2), var(--paper-depth)) rotateX(var(--paper-tilt)); }
+}
+
+/* Keep a single ink rule above a paired row, with the fact sheet in front. */
+body .pc-myth[data-paper]::after {
+  border-top: none;
+  background: var(--color-accent-gold-tint);
+}
+body .pc-myth__claim { border-top: var(--border-foil) solid var(--decor-gold); }
+body .pc-myth__fact { box-shadow: var(--paper-lift); }
+
+/* The torn silhouettes belong to the sheets only. Text, controls and focus
+   outlines remain outside the masks. */
+body [data-paper]::before, body [data-paper]::after {
+  mask: var(--paper-tear) center / 100% 100% no-repeat;
+  inset-block: calc(-1 * var(--space-1));
+}
+body [data-paper]::before {
+  background: var(--color-ink-deep);
+  background-image: repeating-linear-gradient(0deg, transparent 0 2px, var(--color-halftone-teal) 2px 3px);
+}
+body [data-paper]::after, body .pc-myth[data-paper]::after {
+  border: 0;
+  background: var(--newsprint-texture), var(--newsprint);
+}
+body .pc-myth__fact, body [data-paper][aria-current]::after, body .share-confirm__ref-box::after {
+  background: var(--newsprint-teal), var(--color-surface-sage);
+}
+body .pc-myth__claim, body .pc-myth__fact { border: 0; }
+body .pc-myth__fact {
+  mask: var(--paper-tear) center / 100% 100% no-repeat;
+  border-inline-start: var(--border-hairline) dashed var(--color-border-control);
+}
+body .pc-myth strong, body .paper-index, body .share-confirm__step-badge,
+body .share-refer__progress-dot, body .share-refer__group-index {
+  clip-path: polygon(1% 5%, 35% 0, 40% 6%, 78% 2%, 100% 6%, 98% 44%, 100% 95%, 58% 99%, 39% 94%, 0 100%, 2% 63%);
+}
+body .pc-myth, body .pc-step, body .share-confirm__step-item, body .share-privacy__section,
+body .share-refer__group, body .pc-plate {
+  filter: drop-shadow(var(--shadow-torn-edge));
+}
+body .pc-myth__claim .pc-body, body .pc-step .pc-body,
+body .pc-myth__fact .pc-body, body .share-confirm__step-body, body .share-privacy__section p {
+  color: var(--newsprint-ink);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+body .pc-myth__claim .pc-body { font-size: var(--text-body); font-weight: 700; }
+body .pc-myths, body .pc-steps, body .share-confirm__steps-list, body .pc-contents__list,
+body .share-refer__progress-steps {
+  padding-block: var(--space-4);
+  border-block: var(--newsprint-rule) double var(--newsprint-ink);
+}
+body .pc-myth strong, body .pc-step .paper-index { font-family: var(--font-sans); }
+body .pc-myth__claim strong { rotate: -3deg; }
+body .pc-contents__link { font-family: Georgia, 'Times New Roman', serif; }
+body .pc-contents__link[aria-current='true'] { color: var(--color-ink-deep); }
+
+/* A second piece of contrasting stock shows below the torn face. */
+body [data-paper]::before {
+  inset: 0 calc(-1 * var(--space-1)) calc(-1 * var(--space-2)) 0;
+  background-image: var(--press-dots);
+}
+body [data-paper]::after {
+  background-image: var(--newsprint-texture);
+}
+body :is(.pc-plate,.pc-step,.pc-myth,.share-confirm__step-item,.share-privacy__section,.share-refer__group)[data-paper]::after {
+  background-image: var(--press-corner), var(--newsprint-texture);
+}
+body .pc-myth__fact {
+  background-image: var(--press-corner), var(--newsprint-teal);
+  box-shadow: var(--paper-lift);
+}
+body .pc-myth__claim strong, body .paper-index, body .share-confirm__step-badge,
+body .share-refer__group-index { font-size: var(--text-control); }
+body .pc-myth__claim .pc-body { font-size: var(--text-h3); line-height: var(--leading-h3); }
+body .pc-step .pc-body { line-height: var(--leading-body); }
+body .pc-contents__list, body .share-refer__progress-steps { gap: var(--space-4); }
+body .pc-contents__link[aria-current='true']::after,
+body .share-refer__progress-step[aria-current='step']::after {
+  background: var(--masthead-gold);
+}
+body .pc-contents__link[aria-current='true'] { color: var(--newsprint-ink); }
+body .pc-contents__link { font-weight: var(--weight-text-strong); }
+body .pc-contents, body .share-topbar__sheet {
+  background: var(--newsprint-texture), var(--newsprint);
+  border: 0;
+  box-shadow: var(--paper-lift);
+}
+body .share-topbar__sheet { border-inline-start: var(--space-2) solid var(--color-ink-deep); }
+body .pc-label {
+  border: 0;
+  color: var(--newsprint-ink);
+  background: var(--masthead-gold);
+  padding: var(--space-2) var(--space-4);
+  rotate: -2deg;
+  mask: var(--paper-tear) center / 100% 100% no-repeat;
+}
+body .pc-label--stat {
+  background: var(--color-ink-deep);
+  color: var(--newsprint);
+  font: var(--weight-mag-bold) var(--text-h2)/var(--leading-h2) var(--font-display);
+  rotate: 1deg;
+}
+body .pc-note, body .pc-s7__text [data-paper], body .share-confirm__body[data-paper],
+body .share-confirm__colophon[data-paper], body .share-refer__privacy[data-paper] {
+  padding: var(--space-4);
+  border: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+body .pc-quote[data-paper]::after,
+body .pc-s7__closing[data-paper]::after,
+body .pc-note:nth-of-type(odd)::after,
+body .share-refer__reassurance[data-paper]::after,
+body .share-refer__notice[data-paper]::after,
+body .share-confirm__body[data-paper]::after {
+  background: var(--press-corner), var(--newsprint-teal), var(--color-surface-sage);
+}
+body .pc-quote .pc-body, body .pc-s7__closing[data-paper] {
+  color: var(--color-ink-deep);
+  font: italic var(--weight-mag-bold) var(--text-h3)/var(--leading-h3) var(--font-display);
+}
+body .share-refer__notice--offline[data-paper]::after { background: var(--masthead-gold); }
+body :is(.share-refer__error-summary,.share-refer__network-error)[data-paper] {
+  border: 0;
+  border-inline-start: var(--space-1) solid var(--color-status-error-ink);
+}
+body :is(.share-refer__error-summary,.share-refer__network-error)[data-paper]::after {
+  background: var(--color-status-error-bg);
+}
+body :is(.share-refer__error-summary,.share-refer__network-error)[data-paper]::before {
+  background-color: var(--color-status-error-ink);
+}
+body .share-refer__group[data-paper]::before { inset-block: 0 calc(-1 * var(--space-2)); }
+body .share-refer__group[data-paper]::after { mask: none; }
+body .share-refer__group-title, body .share-confirm__steps-heading,
+body .share-privacy__section h2 {
+  border-bottom: var(--newsprint-rule) double var(--newsprint-ink);
+  padding-bottom: var(--space-2);
+  font-family: var(--font-display);
+  color: var(--color-ink-deep);
+}
+body .share-refer-field__input {
+  border-radius: 0;
+  border-bottom-width: var(--border-foil);
+  box-shadow: var(--shadow-torn-edge);
+}
+body .share-refer__ref-box, body .share-confirm__ref-box { border: 0; }
+body .share-refer-main, body .share-confirm-main, body .share-route-status-main {
+  background: var(--masthead-dots), var(--surface-page);
+}
+body :is(.share-refer-sheet,.share-confirm-sheet,.share-route-status-sheet) {
+  border: 0;
+  border-radius: 0;
+  background: var(--newsprint-texture), var(--newsprint);
+  box-shadow: var(--paper-lift);
+  border-top: var(--space-2) solid var(--color-ink-deep);
+}
+body .share-refer-sheet::after, body .share-confirm-sheet::after { content: none; }
+body .share-refer__eyebrow, body .share-confirm__eyebrow, body .share-route-status__eyebrow {
+  width: fit-content;
+  padding: var(--space-2) var(--space-3);
+  background: var(--masthead-gold);
+  color: var(--newsprint-ink);
+  mask: var(--paper-tear) center / 100% 100% no-repeat;
+  rotate: -1deg;
+}
+body .share-refer__progress-steps { gap: var(--space-3); }
+@media (width < 420px) {
+  body .share-refer__progress-steps { grid-template-columns: 1fr; gap: var(--space-4); }
+  body .share-refer__progress-step { flex-direction: row; align-items: center; }
+  body .share-refer__progress-dot { flex-shrink: 0; }
+}

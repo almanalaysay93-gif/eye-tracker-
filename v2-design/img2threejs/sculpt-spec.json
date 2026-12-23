@@ -1,0 +1,19 @@
+{
+  "source": "D:/Downloads/New folder (9)/12-paper-eye.webp",
+  "fallback": "12-paper-eye.webp",
+  "units": "almond half-width = 1.0",
+  "palette": {"forest":"#2f5d3a","sage":"#8fb39a","leaf":"#4f8a4f","cream":"#f1ead8","gold":"#c9a23f","ink":"#1d1b18"},
+  "layers": [
+    {"name":"outerLeaf","shape":"almond 1.0 x 1.08","color":"forest","z":0},
+    {"name":"sclera","shape":"almond 0.9 x 0.82","color":"cream","z":0.02},
+    {"name":"irisBase","shape":"circle r0.36","color":"forest","z":0.04},
+    {"name":"goldRim","shape":"ring r0.36-0.385","color":"gold","z":0.06},
+    {"name":"irisOuterPetals","shape":"28 teardrops, twist 0.55 rad","colors":["leaf","sage","forest"],"z":0.08,"anim":"unfurl rotation.x PI/2 to 0, staggered"},
+    {"name":"irisInnerPetals","shape":"24 teardrops","color":"gold","z":0.10,"anim":"unfurl"},
+    {"name":"pupil","shape":"circle r0.095","color":"ink","z":0.12},
+    {"name":"upperLid","shape":"3 crescent bands forest/gold/sage","z":0.14,"anim":"slide y to close"},
+    {"name":"lowerLid","shape":"3 crescent bands forest/gold/sage","z":0.14,"anim":"slide y to close"}
+  ],
+  "api": ["createPaperEyeModel()","setAssembly(eye,t)","setLidOpen(eye,open)","setIrisUnfurl(eye,u)","triangleCount(obj)"],
+  "budget": {"triangles_max":20000,"measured":1136,"dpr_cap":2,"fps_target":60}
+}

@@ -120,10 +120,10 @@ export function ConfirmationPage({ confirmationState, onNavigate }: Confirmation
           </div>
           <p className="share-confirm__eyebrow">{t('confirm.eyebrow')}</p>
           <h1 className="share-confirm__title">{t(titleKey)}</h1>
-          <p className="share-confirm__body">{t(bodyKey)}</p>
+          <p data-paper="" className="share-confirm__body">{t(bodyKey)}</p>
 
           {resolvedState ? (
-            <div className="share-confirm__ref-box" role="status">
+            <div data-paper="" className="share-confirm__ref-box" role="status">
               <span className="share-confirm__ref-label">{t('confirm.referenceLabel')}:</span>{' '}
               <strong className="share-confirm__ref-code tabular-nums">
                 {resolvedState.referenceCode}
@@ -136,7 +136,7 @@ export function ConfirmationPage({ confirmationState, onNavigate }: Confirmation
 
         <NextStepsList />
 
-        <aside className="share-confirm__colophon">
+        <aside data-paper="" className="share-confirm__colophon">
           <div className="share-confirm__colophon-seals">
             <Seal name="share" size="colophon" alt={t('seal.shareAlt')} />
             <Seal name="spmc" size="colophon" alt={t('seal.spmcAlt')} />

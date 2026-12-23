@@ -4,6 +4,10 @@
    ========================================================================== */
 
 :root {
+  --color-desk-glow-gold: rgba(214, 170, 82, 0.28);
+  --color-desk-glow-gold-clear: rgba(214, 170, 82, 0);
+  --color-particle-gold-soft: rgba(182, 137, 56, 0.75);
+  --color-particle-gold-clear: rgba(182, 137, 56, 0);
   /* Color Roles (DESIGN.md Section 2) */
   --color-action-primary: #1F6F71;
   --color-action-primary-hover: #175A5C;
@@ -17,16 +21,6 @@
   --color-accent-gold-text: #8C651F;
   --color-accent-gold-tint: #FBF6EA;
   --color-accent-gold-glimmer: #F3E6C8;
-  /* Desk hue glows behind the book (soft, low alpha). */
-  --color-desk-glow-gold: rgba(214, 170, 82, 0.28);
-  --color-desk-glow-teal: rgba(42, 157, 159, 0.22);
-  --color-desk-glow-rose: rgba(232, 176, 160, 0.2);
-  /* Fade-out stops keep each hue, so a canvas gradient does not fade through black. */
-  --color-desk-glow-gold-clear: rgba(214, 170, 82, 0);
-  --color-desk-glow-teal-clear: rgba(42, 157, 159, 0);
-  --color-desk-glow-rose-clear: rgba(232, 176, 160, 0);
-  --color-particle-gold-soft: rgba(182, 137, 56, 0.75);
-  --color-particle-gold-clear: rgba(182, 137, 56, 0);
   --color-border-control: #5C6E63;
   --color-border-hairline: #CFE0E0;
   --color-status-error-ink: #A61C2B;
@@ -40,11 +34,11 @@
   --shadow-editorial-subtle: 0 1px 2px rgba(19, 32, 24, 0.05);
 
   /* Layout Widths, Rails, and Reading Measures (TASTE_REVIEW.md Section 4.1) */
-  --height-topbar-mobile: 64px;
-  --height-topbar-desktop: 72px;
+  --height-topbar-mobile: 76px;
+  --height-topbar-desktop: 96px;
   --height-rail-mobile: 60px;
   --height-rail-desktop: 68px;
-  --width-spread-max: 1120px;
+  --width-spread-max: 1340px;
   /* Print magazine page (2026-12-22 redesign) */
   --color-page: #FFFFFF;
   --color-page-edge-1: #F4F7F7;
@@ -57,8 +51,6 @@
     5px 5px 0 0 rgba(23, 40, 42, 0.12),
     10px 10px 0 -2px var(--color-page-edge-2),
     10px 10px 0 -1px rgba(23, 40, 42, 0.10);
-  --gradient-page-spine: linear-gradient(90deg, rgba(23, 40, 42, 0.18) 0, rgba(23, 40, 42, 0.06) 2.5%, rgba(23, 40, 42, 0) 8%);
-  --gradient-page-gutter: linear-gradient(90deg, rgba(23, 40, 42, 0) 45%, rgba(23, 40, 42, 0.07) 48.5%, rgba(23, 40, 42, 0.20) 50%, rgba(23, 40, 42, 0.07) 51.5%, rgba(23, 40, 42, 0) 55%);
   --text-dropcap: 4.4em;
   --text-running: 0.6875rem;
   --page-pad-inline: clamp(24px, 5vw, 72px);
@@ -157,14 +149,14 @@
   /* Typography */
   --text-coverline: clamp(2.75rem, min(7vw, 9.5vh), 6.5rem);
   --text-stat-giant: clamp(8rem, 22vw, 16rem);
-  --text-nameplate: clamp(1.75rem, 3vw, 2.5rem);
+  --text-nameplate: clamp(1.55rem, 3.55vw, 3.55rem);
   --text-issue-line: 0.75rem;
   --text-pullquote: clamp(1.75rem, 3.4vw, 2.75rem);
   --text-caption-print: 0.8125rem;
   --weight-display-strong: 600;
   --weight-text-strong: 600;
   --tracking-coverline: -0.02em;
-  --tracking-nameplate: 0.08em;
+  --tracking-nameplate: 0.015em;
   --leading-coverline: 0.95;
   --measure-coverline: 12ch;
   --numeric-figures: tabular-nums;
@@ -184,13 +176,13 @@
   --opacity-grain: 0.06;
   --height-masthead-band: var(--height-topbar-mobile);
   --height-chapter-bar: calc(var(--touch-target-min) + var(--space-2));
-  --size-seal-masthead: 52px;
-  --size-seal-masthead-sm: 40px;
+  --size-seal-masthead: 78px;
+  --size-seal-masthead-sm: clamp(46px, 14vw, 60px);
   --size-seal-issue: 44px;
   --size-seal-publisher: 56px;
   --size-seal-folio: 28px;
-  --size-seal-colophon: 88px;
-  --size-seal-refer: 40px;
+  --size-seal-colophon: clamp(98px, 10vw, 126px);
+  --size-seal-refer: clamp(48px, 6vw, 68px);
   --pad-roundel: var(--space-1);
   --offset-seal-optical: -2px;
   --aspect-plate-cover: 4 / 5;
@@ -247,8 +239,6 @@
   --perspective-page-turn: 1600px;
   --size-peel-rest: 18px;
   --size-peel-hover: 56px;
-  --gradient-peel: linear-gradient(315deg, var(--color-desk) 0, var(--color-desk) 47%, var(--color-page-back) 50%, var(--color-page-edge-2) 62%, rgba(0, 0, 0, 0) 66%);
-  --color-scrim-desk: rgba(238, 243, 242, 0.88);
   --shadow-book:
     0 1px 1px rgba(23, 40, 42, 0.08),
     0 22px 44px -18px rgba(23, 40, 42, 0.26),
@@ -299,6 +289,71 @@
   }
 }
 
+/* ---- TD-3.1.0 v2 paper-cut (spec sections 2 and 4) ---- */
+:root {
+  /* Color primitives */
+  --color-newsprint: #FAF6EC;
+  --color-ink-newsprint: #1F2A2A;
+  --color-halftone-teal: color-mix(in srgb, var(--color-brand-green) 12%, transparent);
+  --color-tape-gold: #E2B352D9;
+  --shadow-torn-edge: 0 2px 0 color-mix(in srgb, var(--color-ink-newsprint) 15%, transparent);
+  --color-ink-deep: #103F33;
+  --color-ink-deep-strong: #082E27;
+  --color-ink-deep-mid: #256654;
+  --dove-highlight: #FFF9EC;
+  --dove-paper: #F1E3CC;
+  --dove-fold: #C3AA89;
+  --dove-sage: #729079;
+  --dove-honey: #F3CD76;
+  --dove-shadow: #452C15;
+  --color-paper-cream: #FFF5DB;
+
+  /* Semantic aliases */
+  --surface-page: var(--color-newsprint);
+  --surface-plate: var(--color-surface-white);
+  --text-default: var(--color-ink-newsprint);
+  --text-accent: var(--color-accent-gold-text);
+  --action-fill: var(--color-action-primary);
+  --nav-round-fill: var(--color-ink-deep);
+  --decor-gold: var(--color-accent-gold-decorative);
+
+  /* Depth and motion */
+  --depth-z0: 0.2;
+  --depth-z1: 0.5;
+  --depth-z2: 0.8;
+  --depth-z3: 1.1;
+  --motion-enter-min: 40px;
+  --motion-enter-max: 120px;
+  --motion-rotate-max: 6deg;
+  --motion-stagger: 0.06;
+  --motion-ease-paper: power3.out;
+  /* CSS form of --motion-ease-paper (power3.out) for CSS transitions. */
+  --motion-ease-paper-css: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --perspective-stage: 1200px;
+  --motion-tilt-max: 6deg;
+  --motion-dove-wing-max: 35deg;
+  --motion-petal-drift-max: 30px;
+  --motion-petal-rotate-max: 10deg;
+  --motion-flip: 400ms;
+  --motion-route-fade: 300ms;
+  --motion-scrub: 0.6;
+  --motion-dove-flap-distance: 25vh;
+  --motion-trigger-start-phone: top 85%;
+  --motion-trigger-end-phone: top 35%;
+  --motion-pin-end: +=150%;
+  --motion-lenis-duration: 1.1;
+  --breakpoint-pin: 768px;
+  --eye-triangle-max: 20000;
+  --eye-dpr-max: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-flip: 0ms;
+    --motion-route-fade: 0ms;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration-ui-fast: 0ms;
@@ -318,4 +373,39 @@
 
 :root {
   --gradient-cover-wash: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.55) 22%, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0) 62%, rgba(255, 255, 255, 0.7) 100%);
+}
+
+:root {
+  --paper-tab: #F3C96D;
+  --paper-edge: #E5D7B9;
+  --paper-depth: 12px;
+  --paper-tilt: 3deg;
+  --paper-lift: 0 2px 2px rgb(54 42 21 / 12%), 0 12px 18px -12px rgb(54 42 21 / 32%);
+}
+
+:root {
+  --newsprint: #FFFAED;
+  --newsprint-ink: #21342F;
+  --newsprint-rule: 3px;
+  --newsprint-texture: linear-gradient(rgb(255 250 237 / 86%), rgb(255 250 237 / 86%)), var(--texture-grain);
+  --newsprint-teal: linear-gradient(rgb(228 241 233 / 86%), rgb(228 241 233 / 86%)), var(--texture-grain);
+  --paper-tear: url('/plates/paper-tear.svg');
+}
+
+:root {
+  --masthead-type-mobile: clamp(1rem, 4.5vw, 1.85rem);
+  --masthead-dots: radial-gradient(var(--color-halftone-teal) 22%, transparent 24%) 0 0 / 7px 7px;
+  --masthead-gold: #F5CB62;
+}
+
+:root {
+  --press-dots: radial-gradient(rgb(255 250 237 / 35%) 19%, transparent 21%) 0 0 / 5px 5px;
+  --press-corner: linear-gradient(225deg, var(--masthead-gold) 0 16px, transparent 17px);
+}
+
+:root {
+  --folio-contact: 1px 3px 2px rgb(41 32 11 / 24%);
+  --folio-cast: 5px 14px 10px rgb(34 40 24 / 25%);
+  --folio-screen: radial-gradient(ellipse 38% 26% at 100% 0%, rgb(235 183 72 / 28%), transparent);
+  --folio-tape: repeating-linear-gradient(95deg, rgb(255 255 255 / 10%) 0 1px, transparent 1px 4px), var(--color-tape-gold);
 }

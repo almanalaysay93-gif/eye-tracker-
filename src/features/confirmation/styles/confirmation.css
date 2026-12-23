@@ -19,7 +19,7 @@
   border-radius: var(--radius-print);
   box-shadow: var(--shadow-page-strong);
   padding: var(--space-6);
-  overflow: hidden;
+  overflow: clip;
 }
 
 .share-confirm__gold-bar {

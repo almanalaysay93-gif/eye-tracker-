@@ -8,7 +8,7 @@
   display: flex;
   flex-direction: column;
   overflow-x: clip;
-  background-color: var(--color-desk);
+  background-color: var(--surface-page);
   color: var(--color-ink-primary);
 }
 
@@ -105,5 +105,27 @@
 
   .share-route-status-sheet {
     padding: var(--space-8);
+  }
+}
+
+/* Page transitions PT-1 to PT-4: paper fade on newsprint (--motion-route-fade). */
+.share-route {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  animation: share-route-in var(--motion-route-fade) var(--ease-editorial) both;
+  transition: opacity var(--motion-route-fade) var(--ease-editorial);
+}
+
+.share-route[data-leaving='true'] {
+  opacity: 0;
+}
+
+@keyframes share-route-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
   }
 }

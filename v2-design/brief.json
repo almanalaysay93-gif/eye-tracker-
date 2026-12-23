@@ -1,0 +1,126 @@
+{
+  "version": "v2-papercut-0.1",
+  "status": "DRAFT - awaiting user confirmation of openQuestions",
+  "source": "docs/v2-papercut-design-brief.md (D1-D10, A1-A7 user-confirmed)",
+  "goal": "Vox-style paper-cut animated 3D parallax scrollytelling site that moves families and staff to refer an eye donor to SHARE.",
+  "audience": "Filipino families of a recently deceased person, ward nurses and doctors at SPMC, general public. EN and Tagalog.",
+  "oneClaim": "One referral, made in time, can give two people their sight back.",
+  "vibe": ["warm", "dignified", "handmade", "clear explainer", "hopeful, never morbid"],
+  "references": [
+    "Vox explainer paper-cut collage videos (unverified, from general knowledge)",
+    "NYT / Pudding scrollytelling pinned scenes (unverified)",
+    "Existing v1 SHARE Quarterly magazine tokens and copy"
+  ],
+  "antiSlop": [
+    "No dark or forest-green full-bleed backgrounds",
+    "No glassmorphism, glow, neon, purple gradients",
+    "No fake stats, fake testimonials, invented patient stories",
+    "No text baked into images, all copy is real HTML",
+    "No perpetual floating decoration",
+    "No scroll-jacking that blocks keyboard or screen reader",
+    "No random italic word in headlines",
+    "No colour outside teal, white, gold on newsprint"
+  ],
+  "duration": "7 pinned scenes, about 600-800vh total scroll",
+  "aspect": "responsive, 320 to 1440+",
+  "resolution": "web, DPR 1-3",
+  "tech": "Vite 6 + React 19 + TS, CSS 3D transforms, GSAP 3 ScrollTrigger + Lenis (to add, free), lazy three 0.188 hero eye only",
+  "audio": { "voice": false, "music": false, "sfx": false, "bpm": null },
+  "scenes": [
+    { "id": "S1", "name": "hero-paper-eye", "title": "Give the gift of sight" },
+    { "id": "S2", "name": "why-it-matters" },
+    { "id": "S3", "name": "how-it-works" },
+    { "id": "S4", "name": "myths-and-facts" },
+    { "id": "S5", "name": "stories" },
+    { "id": "S6", "name": "refer-a-donor-form" },
+    { "id": "S7", "name": "back-page-colophon" }
+  ],
+  "visualStyle": {
+    "primary": "paper-cut-collage",
+    "secondary": "newsprint-halftone",
+    "requested": true,
+    "reason": "D1 and D6. Paper is tactile and humane, fits a sensitive medical ask, and matches the existing paper-art illustrations.",
+    "material": "Off-white newsprint ground, torn and cut paper layers with soft drop shadow, masking tape strips, gold foil labels, teal ink halftone dots, hand-drawn arrows",
+    "palette": {
+      "ground": "--color-surface-paper (#FAFBF9) plus a new newsprint tint token",
+      "teal": "--color-action-primary #1F6F71, --color-brand-green #2A9D9F, --color-surface-sage",
+      "gold": "--color-accent-gold-decorative #B68938, --color-accent-gold-text #8C651F, tint",
+      "white": "--color-surface-white",
+      "ink": "--color-ink-primary #17282A (text only)"
+    },
+    "motionGrammar": "Pieces slide in from off-stage along Z and XY, rotate a few degrees, settle with a paper-weight ease (power3.out), tape drops last. Scroll out reverses order: tape lifts first, pieces peel away. Depth tiers z0 ground, z1 big cutouts, z2 labels, z3 tape and arrows, each with its own parallax rate.",
+    "camera": "Fixed orthographic-feel CSS perspective 1200px, slight scroll-linked tilt (max 6deg), no free camera",
+    "heroBeat": "Paper eye assembles layer by layer, iris turns, a gold sun rises in the pupil as the title lands",
+    "antiSlop": ["Max 12 moving pieces per scene", "Shadows from one light direction only", "Rotation never above 8deg", "No piece covers body text at rest"]
+  },
+  "motionSkillPacks": [
+    { "pack": "gsap (core, scrolltrigger, timeline, performance)", "requested": true, "needed": true, "reason": "Scrub-linked assemble and disassemble timelines per pinned scene" },
+    { "pack": "iart-ai/motion-design-skills", "requested": false, "needed": false, "reason": "Web only, no film output" },
+    { "pack": "threejs (fundamentals, materials, performance)", "requested": true, "needed": true, "reason": "One lazy layered paper eye in hero (D5)" },
+    { "pack": "animejs", "requested": false, "needed": false, "reason": "Already a dep for button motion only. Keep for micro feedback, do not drive scenes with it" }
+  ],
+  "animationEngineOwnership": {
+    "scrollSmoothing": "Lenis (single instance in app shell, disabled for reduced motion)",
+    "sceneTimelines": "GSAP ScrollTrigger, one master timeline per scene, scrub true, pinned on >=768px, unpinned stacked flow on phones below 768px",
+    "parallaxLayers": "GSAP drives CSS custom properties (--depth progress), CSS computes translate3d per layer depth",
+    "heroWebGL": "three, dynamic import inside src/features/papercut/webgl/**, reads scroll progress from GSAP, static WebP fallback",
+    "microFeedback": "animejs (existing buttonMotion) for button press and form states",
+    "rule": "No two engines animate the same property on the same element"
+  },
+  "production": {
+    "deliverable": "website",
+    "profile": "standard",
+    "finalRenderer": "web-only (Vite build, GitHub Pages). No final film. HyperFrames, Remotion, motionmaxxing film output not used.",
+    "specialists": {
+      "gsap-agent": { "mode": "contribute", "reason": "Own scene timelines" },
+      "parallax-background-agent": { "mode": "contribute", "reason": "Depth tiers and newsprint ground" },
+      "threejs-agent": { "mode": "contribute", "reason": "Hero paper eye" },
+      "motion-a11y-agent": { "mode": "review", "reason": "Reduced motion and keyboard (A2, A5)" },
+      "render-perf-budget-agent": { "mode": "review", "reason": "A1 LCP and 250 KB budget" },
+      "remotion-agent": { "mode": "skip", "reason": "No video deliverable" },
+      "motionmaxxing-agent": { "mode": "review", "reason": "Motion review only" },
+      "open-3d-agent": { "mode": "skip", "reason": "Single procedural eye, no scene capture" }
+    }
+  },
+  "optionalAgents": {
+    "hairline-agent": { "requested": false, "needed": false, "reason": "Skip. Hand-drawn arrows and labels are simple SVG paths. No pointer-responsive line figure needed." },
+    "opus5-videos-agent": { "requested": false, "needed": false, "reason": "Skip. Not a video. Not a renderer." },
+    "ui-ux-pro-max-agent": { "requested": false, "needed": true, "reason": "Recommend. The site holds a 9-field referral form, navigation, i18n toggle and a11y needs. Needs local search evidence for form and scrollytelling a11y patterns." },
+    "img2threejs-agent": { "requested": false, "needed": true, "reason": "Recommend, conditional. 12-paper-eye.webp (alpha cutout) is a 2D reference for the hero eye. img2threejs can rebuild it as procedural layered planes (createPaperEyeModel). Skip if the user prefers textured planes from the cutout." }
+  },
+  "designPrinciples": [
+    { "id": "DP01", "apply": "No 'new' or 'AI' pills. Gold labels only carry real facts (for example '6-hour window' if source-verified)." },
+    { "id": "DP02", "apply": "Scene kickers do not repeat headings. Form keeps full visible labels." },
+    { "id": "DP03", "apply": "Hero title 'Give the gift of sight' uses one weight, no random italic." },
+    { "id": "DP04", "apply": "No monospace. Reference IDs on thank-you use tabular nums in the body font." },
+    { "id": "DP05", "apply": "All new colours, depths, durations as tokens in src/styles/tokens.css (--paper-*, --depth-*, --motion-*)." },
+    { "id": "DP06", "apply": "Show the real referral workflow: real form, real coordinator call button, real steps. No fake UI screenshots." },
+    { "id": "DP07", "apply": "Hero eye and the S6 form get the largest area in their scenes." },
+    { "id": "DP08", "apply": "Spacing scale groups step cards in S3 and myth/fact pairs in S4, no extra boxes." },
+    { "id": "DP09", "apply": "Sub-headline states who, what, when: refer a deceased loved one's eyes to SHARE within the time window." },
+    { "id": "DP10", "apply": "One primary CTA 'Refer a donor' (teal) per scene, coordinator call is secondary. Motion never covers it." },
+    { "id": "DP11", "apply": "Gold is the accent token for emphasis and tape. Teal is action. No other accent." },
+    { "id": "DP12", "apply": "Keep existing public/icons SVG family. Paper arrows are decorative and aria-hidden." },
+    { "id": "DP13", "apply": "Retire DeskParticles, glimmer, desk glows. Only paper, tape, halftone remain." },
+    { "id": "DP14", "apply": "Paper cards: inner radius = max(0, outer - padding), most paper pieces use 0-2px radius." },
+    { "id": "DP15", "apply": "Text sits on solid white or newsprint paper plates, never on moving cutouts. Verify 4.5:1 at rest and mid-scroll." },
+    { "id": "DP16", "apply": "Headline measure max 14ch on phone, balanced wrap, check EN and Tagalog at 320/768/1024/1440." },
+    { "id": "DP17", "apply": "Optical alignment for rotated paper labels checked in screenshots." },
+    { "id": "DP18", "apply": "Tabular nums on reference ID, time window numbers, any count." },
+    { "id": "DP19", "apply": "Hero WebGL loads behind a static WebP poster. Form keeps pending, offline queue and error states." },
+    { "id": "DP20", "apply": "Assemble motion is the feedback for scene entry. Button press and form state use short animejs feedback. Reduced motion shows static collage." }
+  ],
+  "uxLaws": "All 14 laws mapped in thesis.md acceptance; QA owns evidence (Fitts on CTA, Hick on form, Doherty on scrub latency, Jakob on scroll/nav conventions).",
+  "successMetric": "Referral form starts and submissions vs v1; LCP < 2.5 s on phone; 0 a11y AA failures; scrub at 60 fps mid-range phone.",
+  "interactionThesis": "Scroll is the glue: each scroll step pastes the next piece of the story onto the page, and scrolling back un-pastes it.",
+  "planMode": "Planning only. No src change, no install, no commit in Wave 1.",
+  "openQuestions": [
+    "Q1: The source images are AI paper-art illustrations, not photos, and 09-11 have dark forest-green backgrounds that break 'no dark backgrounds' and the teal palette. Approve recolouring/cutting them out (free local Python), or only use the alpha cutouts 12-14 plus the 620px plates?",
+    "Q2: Is 'real photo cut-outs' (D4) satisfied by these illustrations, or will the user supply real photographs?",
+    "Q3: S5 Stories: are there approved, consented real stories? If not, S5 uses general 'what a donation makes possible' copy with no named people.",
+    "Q4: S4 Myths and facts: which myth list and clinical source is approved (for example religion, open-casket, cost)? Need sign-off text.",
+    "Q5: Approve adding gsap and lenis (free, MIT/standard licence) as new dependencies?",
+    "Q6: Rename feature folder magazine to papercut (architecture-rules.json update), or keep the magazine name?",
+    "Q7: Gold for the sampaguita and doves cutouts: keep their native white/green, or recolour to the teal/white/gold palette?"
+  ]
+}

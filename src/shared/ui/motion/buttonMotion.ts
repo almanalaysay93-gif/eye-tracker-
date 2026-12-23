@@ -19,6 +19,7 @@ export const GLASS_SELECTOR = [
   '.share-topbar__sheet-close',
   '.share-refer__draft-clear',
   '.share-contents__thumb',
+  '.pc-round',
 ].join(',');
 
 const SHEEN_FALLBACK_MS = 600;

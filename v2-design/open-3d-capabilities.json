@@ -1,0 +1,12 @@
+{
+  "profile": "generic-local",
+  "cloud": false,
+  "available": {
+    "three": "node_modules/three (r17x build present)",
+    "chromium_headless": "ms-playwright chromium-1248, SwiftShader WebGL render verified",
+    "procedural_geometry": true,
+    "gltf_export": "possible via three/examples GLTFExporter, not run"
+  },
+  "unavailable": ["cloud image-to-3D", "paid mesh generation", "Blender (not checked)"],
+  "constraints": {"triangles_max": 20000, "dpr_cap": 2, "fps_target": 60, "fallback": "12-paper-eye.webp"}
+}

@@ -10,7 +10,7 @@ export interface TopBarProps {
   readonly onNavigate?: (path: string) => void;
 }
 
-/** SEC-MAST-1: the glass masthead on every route: SPMC seal, SHARE seal, then the title. */
+/** SEC-MAST-1: the paper masthead on every route: SPMC seal, SHARE seal, then the title. */
 export function TopBar({ currentPath, onNavigate }: TopBarProps) {
   const { language, toggleLanguage, t } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -118,7 +118,8 @@ export function TopBar({ currentPath, onNavigate }: TopBarProps) {
           <Seal name="spmc" size="masthead" alt="" />
           <Seal name="share" size="masthead" alt="" />
           <span className="share-topbar__nameplate" aria-hidden="true">
-            {t('masthead.brandTitle')}
+            <span className="share-topbar__wordmark">{t('masthead.brandTitle').split(' ')[0]}</span>{' '}
+            <span>{t('masthead.brandTitle').split(' ').slice(1).join(' ')}</span>
           </span>
         </a>
 

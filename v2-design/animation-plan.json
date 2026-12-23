@@ -1,0 +1,52 @@
+{
+  "version": "AP-1.0.0",
+  "sources": ["TD-3.1.0", "SC-2.1.0", "brief D1-D35 R1-R11"],
+  "rules": {
+    "oneEnginePerProperty": true,
+    "scrollProgressSource": "GSAP ScrollTrigger only; Lenis calls ScrollTrigger.update each frame",
+    "gsapWritesCssVars": "GSAP ScrollTrigger scrub sets CSS custom properties on scene elements; CSS composes transform from those vars",
+    "layering": "Parallax on tier wrapper .tier-z0..z3, assembly on pieces inside tiers, tilt on .stage. Three nested elements, so no element has two transform writers.",
+    "noLiteralValues": "Consumers read tokens only (SR-01)"
+  },
+  "engines": {
+    "gsap-scrolltrigger": "Scene layers via CSS vars, dove and petal vars, eye progress value",
+    "lenis": "Smooth scroll position only",
+    "threejs": "Hero eye mesh inside its canvas only",
+    "animejs": "Button press ripple only (buttonMotion)",
+    "css-transition": "Route fade, contents panel, myth flip, FACT stamp. See conflict OC-1."
+  },
+  "animations": [
+    {"id": "A-LENIS", "target": "window scroll", "property": "scroll position", "engine": "lenis", "values": "duration --motion-lenis-duration, native touch", "reduced": "off"},
+    {"id": "A-STAGE-TILT", "target": ".scene .stage (S1-S7)", "property": "--stage-tilt -> transform rotateX", "engine": "gsap-scrolltrigger", "values": "0 to --motion-tilt-max, perspective --perspective-stage, linear", "reduced": "none"},
+    {"id": "A-PAR-Z0", "target": ".tier-z0", "property": "--par-y -> transform translateY", "engine": "gsap-scrolltrigger", "values": "scroll x --depth-z0, linear", "reduced": "none"},
+    {"id": "A-PAR-Z1", "target": ".tier-z1", "property": "--par-y -> transform translateY", "engine": "gsap-scrolltrigger", "values": "scroll x --depth-z1", "reduced": "none"},
+    {"id": "A-PAR-Z2", "target": ".tier-z2", "property": "--par-y -> transform translateY", "engine": "gsap-scrolltrigger", "values": "scroll x --depth-z2", "reduced": "none"},
+    {"id": "A-PAR-Z3", "target": ".tier-z3", "property": "--par-y -> transform translateY", "engine": "gsap-scrolltrigger", "values": "scroll x --depth-z3", "reduced": "none"},
+    {"id": "A-ASM-S1", "target": "S1 .piece (title plate, CTAs, tape)", "property": "--piece-x, --piece-y, --piece-r -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "--motion-enter-min..max, rotate <= --motion-rotate-max, stagger --motion-stagger, ease --motion-ease-paper, pin top top to --motion-pin-end, scrub --motion-scrub", "reduced": "assembled"},
+    {"id": "A-EYE-PROGRESS", "target": "S1 eye controller (JS value, not DOM)", "property": "progress 0..1", "engine": "gsap-scrolltrigger", "values": "S1 trigger progress", "reduced": "not created"},
+    {"id": "A-EYE-MESH", "target": "S1 canvas: eye layers, iris, pupil sun", "property": "mesh position.z, iris rotation, sun position", "engine": "threejs", "values": "reads A-EYE-PROGRESS; ease --motion-ease-paper; <= 20k tris, DPR <= 2", "reduced": "poster 12-paper-eye.webp"},
+    {"id": "A-ASM-S2", "target": "S2 morning view, gold labels, tape", "property": "--piece-* -> transform (rotateX on view); opacity", "engine": "gsap-scrolltrigger", "values": "as A-ASM-S1", "reduced": "assembled"},
+    {"id": "A-ASM-S3", "target": "S3 step cards", "property": "--piece-* -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "deal from stack, as A-ASM-S1", "reduced": "assembled"},
+    {"id": "A-ARROW-S3", "target": "S3 arrow mask element", "property": "--arrow-scale -> transform scale", "engine": "gsap-scrolltrigger", "values": "0 to 1 along S3 timeline", "reduced": "complete"},
+    {"id": "A-ASM-S4", "target": "S4 card wrappers .myth-slot", "property": "--piece-* -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "as A-ASM-S1", "reduced": "assembled, fronts shown"},
+    {"id": "A-ASM-S5", "target": "S5 family plate, sampaguita layers, quote plate, tape", "property": "--piece-* -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "as A-ASM-S1", "reduced": "assembled"},
+    {"id": "A-ASM-S6", "target": "S6 frame pieces only (never form)", "property": "--piece-* -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "as A-ASM-S1; timeline paused while focus is inside S6", "reduced": "assembled"},
+    {"id": "A-ASM-S7", "target": "S7 doves, seals, colophon lines", "property": "--piece-* -> transform; opacity", "engine": "gsap-scrolltrigger", "values": "no pin, start --motion-trigger-start-phone, end --motion-trigger-end-phone, scrub --motion-scrub", "reduced": "assembled"},
+    {"id": "A-DOVE-PATH", "target": ".dove (outer)", "property": "--dove-x, --dove-y -> transform translate", "engine": "gsap-scrolltrigger", "values": "scroll-mapped path per scene, linear", "reduced": "static"},
+    {"id": "A-DOVE-WING-L", "target": ".dove .wing-left", "property": "--wing -> transform rotate", "engine": "gsap-scrolltrigger", "values": "phase from scroll distance, one cycle per --motion-dove-flap-distance, amplitude --motion-dove-wing-max, 0deg at rest", "reduced": "0deg"},
+    {"id": "A-DOVE-WING-R", "target": ".dove .wing-right", "property": "--wing (mirrored) -> transform rotate", "engine": "gsap-scrolltrigger", "values": "same var as A-DOVE-WING-L, mirrored in CSS", "reduced": "0deg"},
+    {"id": "A-PETAL", "target": ".petal (per scene)", "property": "--petal-y, --petal-r -> transform", "engine": "gsap-scrolltrigger", "values": "0..--motion-petal-drift-max, +/- --motion-petal-rotate-max, no idle", "reduced": "static"},
+    {"id": "A-FLIP", "target": ".myth-card inner face (inside .myth-slot)", "property": "transform rotateY", "engine": "css-transition", "values": "0 to 180deg, --motion-flip, --motion-ease-paper, aria-pressed toggles", "reduced": "face swap, no rotation"},
+    {"id": "A-STAMP", "target": ".fact-stamp", "property": "transform scale; opacity", "engine": "css-transition", "values": "scale 1.2 to 1, opacity 0 to 1, --motion-flip, --motion-ease-paper", "reduced": "shown"},
+    {"id": "A-ROUTE", "target": "route outlet wrapper", "property": "opacity", "engine": "css-transition", "values": "1 to 0 to 1, --motion-route-fade, --ease-editorial", "reduced": "instant"},
+    {"id": "A-PANEL", "target": "contents panel", "property": "opacity; transform translateY", "engine": "css-transition", "values": "--space-4 to 0, --duration-ui-fast, --ease-editorial", "reduced": "instant"},
+    {"id": "A-BTN", "target": "button ripple span", "property": "ripple transform; opacity", "engine": "animejs", "values": "--dur-ripple, existing buttonMotion; button scale 0.98 stays in buttonMotion", "reduced": "no ripple"},
+    {"id": "A-NAV", "target": "round prev/next 27, 28", "property": "scroll position", "engine": "lenis", "values": "lenis.scrollTo scene start; focus target h2", "reduced": "native jump"}
+  ],
+  "conflicts": [
+    {"id": "OC-1", "issue": "Brief engine list has no owner for route fade, panel, flip, stamp. animejs is button-only.", "resolution": "Assign CSS transitions with existing tokens. Needs orchestrator approval."},
+    {"id": "OC-2", "issue": "Parallax translateY and assembly translate3d both target pieces.", "resolution": "Split onto tier wrapper vs piece. Resolved in this plan."},
+    {"id": "OC-3", "issue": "v1 animejs use in src/features/magazine/transition/hingeFlip.ts and components/BookCover.tsx.", "resolution": "Retire in v2 build so animejs owns only A-BTN."},
+    {"id": "OC-4", "issue": "thesis says plates still at rest, but z2 has parallax --depth-z2.", "resolution": "Plates move with tier during scroll and hold at rest; text never moves inside plate. Flag to theme owner."}
+  ]
+}

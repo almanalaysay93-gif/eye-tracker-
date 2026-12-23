@@ -1,0 +1,3695 @@
+{
+ "1440-normal": {
+  "errors": [],
+  "structure": {
+   "h1": 1,
+   "htmlLang": "en",
+   "sceneLangs": [
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en"
+   ],
+   "decorativeWithFocusable": [],
+   "doveHidden": "true",
+   "overlayTiersHidden": false,
+   "liveRegions": [],
+   "smallTargets": [
+    {
+     "t": "Privacy",
+     "w": 65,
+     "h": 31,
+     "inline": true
+    }
+   ],
+   "lenis": "lenis",
+   "inlineTransforms": 72
+  },
+  "tabOrder": [
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "English|Tagalog Switch langu",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer Now",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "English|Tagalog Switch langu",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer Now",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "English|Tagalog Switch langu",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer Now",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   }
+  ],
+  "tabInvisible": [
+   "Skip to main content",
+   "Skip to main content",
+   "Skip to main content"
+  ],
+  "tabNoRing": [
+   "Skip to main contentSHARE Ey",
+   "Skip to main contentSHARE Ey",
+   "Skip to main contentSHARE Ey"
+  ],
+  "modal": {
+   "openFocusInDialog": true,
+   "trapHolds": true,
+   "shiftTrapHolds": true,
+   "closedByEscape": true,
+   "focusRestored": true,
+   "selectFocus": {
+    "tag": "H2",
+    "id": "scene-s4-title"
+   }
+  },
+  "contrast": {
+   "scene-s1@0.3": {
+    "n": 9,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@0.6": {
+    "n": 9,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "P",
+      "text": "1 donor",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "2 people can see again",
+      "ratio": 1,
+      "alpha": 0,
+      "large": true
+     },
+     {
+      "tag": "P",
+      "text": "Each cornea goes to one person",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "The cornea is the clear front ",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@1": {
+    "n": 9,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "P",
+      "text": "1 donor",
+      "ratio": 3.76,
+      "alpha": 0.83,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "2 people can see again",
+      "ratio": 1.7,
+      "alpha": 0.38,
+      "large": true
+     },
+     {
+      "tag": "P",
+      "text": "Each cornea goes to one person",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "The cornea is the clear front ",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.3": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.6": {
+    "n": 9,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "P",
+      "text": "1 donor",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "2 people can see again",
+      "ratio": 1,
+      "alpha": 0,
+      "large": true
+     },
+     {
+      "tag": "P",
+      "text": "Each cornea goes to one person",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "The cornea is the clear front ",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@1": {
+    "n": 14,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "LI",
+      "text": "3. A trained coordinator talks",
+      "ratio": 1.12,
+      "alpha": 0.06,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "3. A trained coordinator talks",
+      "ratio": 1.12,
+      "alpha": 0.06,
+      "large": false
+     },
+     {
+      "tag": "LI",
+      "text": "4. Recovery takes about 20 to ",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "4. Recovery takes about 20 to ",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.6": {
+    "n": 14,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "LI",
+      "text": "1. Call SHARE. Tell the coordi",
+      "ratio": 1.03,
+      "alpha": 0.02,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "1. Call SHARE. Tell the coordi",
+      "ratio": 1.03,
+      "alpha": 0.02,
+      "large": false
+     },
+     {
+      "tag": "LI",
+      "text": "2. While you wait: close the e",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "2. While you wait: close the e",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@1": {
+    "n": 14,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "MythEye donation goes against ",
+      "ratio": 1.12,
+      "alpha": 0.06,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythBlood type must match.Fact",
+      "ratio": 1.12,
+      "alpha": 0.06,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythThe family pays for the pr",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythYou can donate your eyes w",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.6": {
+    "n": 13,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "MythEye donation disfigures th",
+      "ratio": 1.14,
+      "alpha": 0.07,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythPeople with glasses or cat",
+      "ratio": 1.14,
+      "alpha": 0.07,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythOlder adults are too old t",
+      "ratio": 1.03,
+      "alpha": 0.02,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "MythThe whole eye is transplan",
+      "ratio": 1.03,
+      "alpha": 0.02,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@1": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "P",
+      "text": "For the recipient, a return to",
+      "ratio": 3.15,
+      "alpha": 0.51,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "Eyes that cannot be transplant",
+      "ratio": 3.15,
+      "alpha": 0.51,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.6": {
+    "n": 7,
+    "min": 1,
+    "fails": [
+     {
+      "tag": "P",
+      "text": "For the family, a legacy: thei",
+      "ratio": 1.01,
+      "alpha": 0.01,
+      "large": true
+     },
+     {
+      "tag": "P",
+      "text": "For the recipient, a return to",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "P",
+      "text": "Eyes that cannot be transplant",
+      "ratio": 1,
+      "alpha": 0,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@1": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@1": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@1": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   }
+  },
+  "flash": {
+   "frames": 61,
+   "ms": 8777,
+   "opposingPairs": 0,
+   "maxFrameDeltaLum": 0.071,
+   "lumRange": [
+    "0.803",
+    "0.912"
+   ]
+  },
+  "prefSwitch": {
+   "attr": "true",
+   "lenisClass": false,
+   "inlineTransforms": 0,
+   "pinSpacers": 0,
+   "focusOk": true
+  },
+  "routeFocus": {
+   "path": "/refer",
+   "tag": "H1",
+   "text": "Submit an Eye Donation Referral"
+  }
+ },
+ "1440-reduced": {
+  "errors": [],
+  "structure": {
+   "h1": 1,
+   "htmlLang": "en",
+   "sceneLangs": [
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en"
+   ],
+   "decorativeWithFocusable": [],
+   "doveHidden": "true",
+   "overlayTiersHidden": false,
+   "liveRegions": [],
+   "smallTargets": [
+    {
+     "t": "Privacy",
+     "w": 61,
+     "h": 23,
+     "inline": true
+    }
+   ],
+   "lenis": "",
+   "inlineTransforms": 0
+  },
+  "tabOrder": [
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "English|Tagalog Switch langu",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer Now",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "English|Tagalog Switch langu",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer Now",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   }
+  ],
+  "tabInvisible": [],
+  "tabNoRing": [
+   "Skip to main contentSHARE Ey"
+  ],
+  "modal": {
+   "openFocusInDialog": true,
+   "trapHolds": true,
+   "shiftTrapHolds": true,
+   "closedByEscape": true,
+   "focusRestored": true,
+   "selectFocus": {
+    "tag": "H2",
+    "id": "scene-s4-title"
+   }
+  },
+  "contrast": {
+   "scene-s1@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@1": {
+    "n": 11,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.3": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.6": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@1": {
+    "n": 12,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.6": {
+    "n": 17,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@1": {
+    "n": 17,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.6": {
+    "n": 13,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@1": {
+    "n": 13,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@1": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@1": {
+    "n": 8,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@1": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   }
+  },
+  "flash": {
+   "frames": 61,
+   "ms": 8553,
+   "opposingPairs": 0,
+   "maxFrameDeltaLum": 0.021,
+   "lumRange": [
+    "0.807",
+    "0.913"
+   ]
+  },
+  "routeFocus": {
+   "path": "/refer",
+   "tag": "H1",
+   "text": "Submit an Eye Donation Referral"
+  }
+ },
+ "390-normal": {
+  "errors": [],
+  "structure": {
+   "h1": 1,
+   "htmlLang": "en",
+   "sceneLangs": [
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en"
+   ],
+   "decorativeWithFocusable": [],
+   "doveHidden": "true",
+   "overlayTiersHidden": false,
+   "liveRegions": [],
+   "smallTargets": [
+    {
+     "t": "Privacy",
+     "w": 67,
+     "h": 32,
+     "inline": true
+    }
+   ],
+   "lenis": "lenis",
+   "inlineTransforms": 72
+  },
+  "tabOrder": [
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Open menu",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Open menu",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": false,
+    "ring": true
+   }
+  ],
+  "tabInvisible": [
+   "Skip to main content",
+   "Skip to main content",
+   "Skip to main content"
+  ],
+  "tabNoRing": [
+   "Skip to main contentSHARE Ey",
+   "Skip to main contentSHARE Ey"
+  ],
+  "modal": {
+   "openFocusInDialog": true,
+   "trapHolds": true,
+   "shiftTrapHolds": true,
+   "closedByEscape": true,
+   "focusRestored": true,
+   "selectFocus": {
+    "tag": "H2",
+    "id": "scene-s4-title"
+   }
+  },
+  "contrast": {
+   "scene-s1@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@1": {
+    "n": 9,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.3": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.6": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@1": {
+    "n": 8,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.6": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@1": {
+    "n": 11,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.3": {
+    "n": 8,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.6": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@1": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@1": {
+    "n": 8,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@1": {
+    "n": 6,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@1": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   }
+  },
+  "flash": {
+   "frames": 61,
+   "ms": 3494,
+   "opposingPairs": 0,
+   "maxFrameDeltaLum": 0.121,
+   "lumRange": [
+    "0.699",
+    "0.902"
+   ]
+  },
+  "prefSwitch": {
+   "attr": "true",
+   "lenisClass": false,
+   "inlineTransforms": 0,
+   "pinSpacers": 0,
+   "focusOk": true
+  },
+  "routeFocus": {
+   "path": "/refer",
+   "tag": "H1",
+   "text": "Submit an Eye Donation Referral"
+  }
+ },
+ "390-reduced": {
+  "errors": [],
+  "structure": {
+   "h1": 1,
+   "htmlLang": "en",
+   "sceneLangs": [
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en",
+    "en"
+   ],
+   "decorativeWithFocusable": [],
+   "doveHidden": "true",
+   "overlayTiersHidden": false,
+   "liveRegions": [],
+   "smallTargets": [
+    {
+     "t": "Privacy",
+     "w": 61,
+     "h": 23,
+     "inline": true
+    }
+   ],
+   "lenis": "",
+   "inlineTransforms": 0
+  },
+  "tabOrder": [
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Open menu",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "SHARE Eye Donation",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Open menu",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s1",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation disfigures ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythPeople with glasses or c",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythOlder adults are too old",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe whole eye is transpl",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythDoctors will not try as ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythA signed donor card mean",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythEye donation goes agains",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythBlood type must match.Fa",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythThe family pays for the ",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "MythYou can donate your eyes",
+    "scene": "scene-s4",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Refer a donor",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Call the SHARE coordinator",
+    "scene": "scene-s6",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Privacy",
+    "scene": "scene-s7",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Previous scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Contents",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Next scene",
+    "scene": "nav",
+    "visible": true,
+    "ring": true
+   },
+   {
+    "t": "Skip to main contentSHARE Ey",
+    "scene": "other",
+    "visible": true,
+    "ring": false
+   },
+   {
+    "t": "Skip to main content",
+    "scene": "other",
+    "visible": true,
+    "ring": true
+   }
+  ],
+  "tabInvisible": [],
+  "tabNoRing": [
+   "Skip to main contentSHARE Ey",
+   "Skip to main contentSHARE Ey"
+  ],
+  "modal": {
+   "openFocusInDialog": true,
+   "trapHolds": true,
+   "shiftTrapHolds": true,
+   "closedByEscape": true,
+   "focusRestored": true,
+   "selectFocus": {
+    "tag": "H2",
+    "id": "scene-s4-title"
+   }
+  },
+  "contrast": {
+   "scene-s1@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s1@1": {
+    "n": 9,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.3": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@0.6": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s2@1": {
+    "n": 10,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.3": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@0.6": {
+    "n": 14,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s3@1": {
+    "n": 11,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.3": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@0.6": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s4@1": {
+    "n": 9,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s5@1": {
+    "n": 8,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.3": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@0.6": {
+    "n": 7,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s6@1": {
+    "n": 6,
+    "min": 1.25,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.3": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@0.6": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   },
+   "scene-s7@1": {
+    "n": 8,
+    "min": 1.13,
+    "fails": [
+     {
+      "tag": "BUTTON",
+      "text": "Previous scene",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Contents",
+      "ratio": 1.25,
+      "alpha": 1,
+      "large": false
+     },
+     {
+      "tag": "BUTTON",
+      "text": "Next scene",
+      "ratio": 1.13,
+      "alpha": 0.5,
+      "large": false
+     }
+    ]
+   }
+  },
+  "flash": {
+   "frames": 61,
+   "ms": 3405,
+   "opposingPairs": 0,
+   "maxFrameDeltaLum": 0.086,
+   "lumRange": [
+    "0.685",
+    "0.937"
+   ]
+  },
+  "routeFocus": {
+   "path": "/refer",
+   "tag": "H1",
+   "text": "Submit an Eye Donation Referral"
+  }
+ }
+}

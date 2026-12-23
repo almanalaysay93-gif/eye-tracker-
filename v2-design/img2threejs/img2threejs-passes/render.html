@@ -1,0 +1,10 @@
+<!doctype html><html><body style="margin:0;background:#fff">
+<script type="importmap">{"imports":{"three":"../../../node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { createPaperEyeModel, setAssembly, setLidOpen, setIrisUnfurl } from '../paperEye.js';
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(900,450);r.setClearColor(0xffffff);document.body.appendChild(r.domElement);
+const s=new THREE.Scene();const c=new THREE.PerspectiveCamera(30,2,0.1,10);c.position.set(0,0,3.6);
+s.add(new THREE.AmbientLight(0xffffff,1.6));const d=new THREE.DirectionalLight(0xffffff,1.6);d.position.set(-1,2,3);s.add(d);
+const e=createPaperEyeModel();setAssembly(e,1);setLidOpen(e,1);setIrisUnfurl(e,1);s.add(e);r.render(s,c);
+</script></body></html>

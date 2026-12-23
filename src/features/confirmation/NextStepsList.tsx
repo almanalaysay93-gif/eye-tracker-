@@ -34,7 +34,7 @@ export function NextStepsList() {
       </h2>
       <ol className="share-confirm__steps-list">
         {NEXT_STEPS.map((step) => (
-          <li key={step.numeral} className="share-confirm__step-item">
+          <li key={step.numeral} data-paper="" className="share-confirm__step-item">
             <span className="share-confirm__step-badge tabular-nums" aria-hidden="true">
               {step.numeral}
             </span>

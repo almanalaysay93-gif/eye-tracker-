@@ -1,0 +1,23 @@
+{
+  "version": "PP-1.0.0",
+  "deliverable": "web-only",
+  "finalFilm": false,
+  "rendererDecision": {
+    "choice": "live browser runtime",
+    "engines": ["gsap ScrollTrigger", "lenis", "three (lazy dynamic import, S1 only)", "animejs (buttons only)", "CSS transitions"],
+    "rejected": [
+      {"option": "HyperFrames or video loop", "reason": "Scenes must scrub and reverse with scroll (D10); no timed autoplay (SR-10)"},
+      {"option": "Remotion or html-video render", "reason": "No film deliverable in brief"},
+      {"option": "Motionmaxxing final-film mode", "reason": "Contribution mode only"}
+    ]
+  },
+  "assets": {
+    "eye": "procedural Three.js mesh, poster 12-paper-eye.webp",
+    "dove": "layered SVG from 14-doves.webp (D22)",
+    "sampaguita": "13-sampaguita.webp",
+    "scenePlates": ["10-morning-view.webp", "11-family-conversation.webp", "22-stay-connected.webp"]
+  },
+  "budgets": {"movingPiecesPerScene": 12, "eyeTriangles": 20000, "eyeDpr": 2, "lcp": "< 2.5s", "cls": "< 0.1", "inp": "< 200ms"},
+  "lifecycle": ["refresh triggers after fonts and images", "kill and rebuild on crossing --breakpoint-pin", "kill on route unmount", "dispose renderer, geometry, textures"],
+  "handoff": {"to": ["gsap-agent", "threejs/img2threejs-agent", "qa"], "files": ["motion-doctrine.md", "animation-plan.json", "shot-plan.md", "motionmaxxing-plan.md"]}
+}

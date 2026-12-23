@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "project": "SHARE Eye Donation v2",
+    "role": "design-dna-agent",
+    "date": "2026-12-23",
+    "mirrors": ["speckit-theme-design TD-3.1.0", "speckit-scrollme SC-2.1.0"],
+    "rule": "Mirror only. Every value comes from the locked specs. CSS variable names are the source of truth; this file adds no new values."
+  },
+  "style": {
+    "primary": "Vox papercut explainer collage",
+    "supporting": "Halftone newsprint",
+    "ground": "light newsprint only, no dark backgrounds"
+  },
+  "color": {
+    "newsprint": { "var": "--color-newsprint", "value": "#FAF6EC", "use": "Page ground z0" },
+    "ink": { "var": "--color-ink-newsprint", "value": "#1F2A2A", "use": "Body text on newsprint" },
+    "inkDeep": { "var": "--color-ink-deep", "value": "#103F33", "use": "Round nav fill, asset dark green" },
+    "inkDeepStrong": { "var": "--color-ink-deep-strong", "value": "#082E27", "use": "Pressed ring" },
+    "inkDeepMid": { "var": "--color-ink-deep-mid", "value": "#256654", "use": "Button mid shade, hover ring" },
+    "paperCream": { "var": "--color-paper-cream", "value": "#FFF5DB", "use": "Button glyph and paper face" },
+    "teal": { "var": "--color-action-primary", "value": "#1F6F71", "hover": { "var": "--color-action-primary-hover", "value": "#175A5C" }, "use": "Primary CTA, links" },
+    "tealBrand": { "var": "--color-brand-green", "value": "#2A9D9F", "use": "Halftone base, focus ring. Not for text" },
+    "white": { "var": "--color-surface-white", "value": "#FFFFFF", "use": "Text plates" },
+    "goldDecor": { "var": "--color-accent-gold-decorative", "value": "#B68938", "use": "Stamps, frames. Not for text" },
+    "goldText": { "var": "--color-accent-gold-text", "value": "#8C651F", "use": "Gold labels on white or newsprint" },
+    "goldTint": { "var": "--color-accent-gold-tint", "value": "#FBF6EA", "use": "FACT card back" },
+    "tape": { "var": "--color-tape-gold", "value": "#E2B352", "opacity": 0.85, "use": "Tape strips z3" },
+    "halftone": { "var": "--color-halftone-teal", "value": "--color-brand-green at 12% opacity", "use": "Halftone dots on z0" },
+    "errorInk": { "var": "--color-status-error-ink", "value": "#A61C2B" },
+    "errorBg": { "var": "--color-status-error-bg", "value": "#FDF2F3" }
+  },
+  "aliases": {
+    "--surface-page": "--color-newsprint",
+    "--surface-plate": "--color-surface-white",
+    "--text-default": "--color-ink-newsprint",
+    "--text-accent": "--color-accent-gold-text",
+    "--action-fill": "--color-action-primary",
+    "--nav-round-fill": "--color-ink-deep",
+    "--decor-gold": "--color-accent-gold-decorative"
+  },
+  "shadow": {
+    "tornEdge": { "var": "--shadow-torn-edge", "value": "0 2px 0 --color-ink-newsprint at 15% opacity" }
+  },
+  "type": {
+    "note": "Existing tokens, unchanged (CR-03). Values live in tokens.css.",
+    "scale": [
+      { "role": "Hero title", "family": "--font-display", "size": "--text-coverline", "leading": "--leading-coverline", "tracking": "--tracking-coverline", "weight": "--weight-display-strong", "measure": "--measure-coverline, 14ch on phone" },
+      { "role": "Scene heading", "family": "--font-display", "size": "--text-h2", "leading": "--leading-h2", "tracking": "--tracking-display", "weight": "--weight-display-strong" },
+      { "role": "Card heading", "family": "--font-sans", "size": "--text-h3", "leading": "--leading-h3", "tracking": "--tracking-h3", "weight": "--weight-text-strong" },
+      { "role": "Body", "family": "--font-sans", "size": "--text-body-magazine", "leading": "--leading-body", "weight": 400 },
+      { "role": "Gold label", "family": "--font-sans", "size": "--text-caption", "leading": "--leading-caption", "tracking": "--tracking-eyebrow", "weight": "--weight-text-strong" },
+      { "role": "Stat label", "family": "--font-display", "size": "--text-stat-giant", "leading": "--leading-coverline", "weight": "--weight-display-strong" },
+      { "role": "Reference ID", "family": "--font-sans", "size": "--text-body", "feature": "--numeric-figures" }
+    ]
+  },
+  "spacing": { "scale": "--space-0 to --space-24 (existing)", "radii": ["--radius-sm", "--radius-md", "--radius-pill", "--radius-roundel"], "radiusRule": "inner = outer minus padding", "borders": ["--rule-hair", "--rule-medium", "--border-foil"], "focus": ["--focus-ring-width", "--focus-ring-offset"], "touch": "--touch-target-min (44px)" },
+  "layout": { "grid": "--grid-columns 12", "gridTablet": "--grid-columns-tablet 6", "gutter": "--grid-gutter", "reading": "--width-reading-max", "form": "--width-form-max", "breakpointPin": "768px" },
+  "depth": {
+    "order": "z0 ground, z1 cut-outs, z2 plates and labels, z3 tape and arrows",
+    "tiers": [
+      { "z": 0, "var": "--depth-z0", "speed": 0.2, "content": "Newsprint ground, halftone" },
+      { "z": 1, "var": "--depth-z1", "speed": 0.5, "content": "Large photo cut-outs" },
+      { "z": 2, "var": "--depth-z2", "speed": 0.8, "content": "Text plates, gold labels" },
+      { "z": 3, "var": "--depth-z3", "speed": 1.1, "content": "Tape, arrows, stamps" }
+    ],
+    "perspective": "--perspective-stage 1200px",
+    "tiltMax": "--motion-tilt-max 6deg",
+    "maxMovingPiecesPerScene": 12
+  },
+  "motion": {
+    "enter": { "min": "40px (z3)", "max": "120px (z1)", "rotateMax": "6deg", "stagger": 0.06, "ease": "power3.out" },
+    "scrub": 0.6,
+    "pinEnd": "+=150%",
+    "phoneTrigger": { "start": "top 85%", "end": "top 35%" },
+    "lenisDuration": 1.1,
+    "dove": { "wingMax": "35deg", "flapDistance": "25vh per full cycle", "rest": "wings still at scroll rest" },
+    "petal": { "driftMax": "30px", "rotateMax": "10deg", "idle": "none" },
+    "flip": "400ms",
+    "routeFade": "300ms",
+    "eye": { "triangleMax": 20000, "dprMax": 2, "fallback": "12-paper-eye.webp" },
+    "reducedMotion": "Lenis off, no pin, assembled scenes, no dove or petal motion"
+  },
+  "assetMaterial": {
+    "source": "D:/Downloads/New folder (9) and UI-preview.png",
+    "observed": "Flat vector paper layers in dark green #103F33, mid green #256654, cream #FFF5DB, gold #E2B352. Each button has a 2 to 4px darker offset base edge and a gold swoosh highlight top right.",
+    "mapping": "Asset colors map to the locked tokens above (R3). No new values."
+  }
+}
