@@ -4,7 +4,7 @@
  * - Same-origin static assets: Cache-First (hashed names are immutable).
  * - Old share-eye-* caches are deleted on activate when CACHE_VERSION changes.
  */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const PAGES_CACHE = `share-eye-pages-${CACHE_VERSION}`;
 const ASSETS_CACHE = `share-eye-assets-${CACHE_VERSION}`;
 // BASE is the deploy subpath (for example /eye-tracker-/ on GitHub Pages), taken from the scope.
