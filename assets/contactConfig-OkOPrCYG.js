@@ -1,0 +1,1 @@
+const e=Object.freeze({brandName:"SHARE Eye Donation",organizationName:"SHARE",cityRegion:"Davao City, Philippines",hotlineDisplay:"09496836024",hotlineFormatted:"0949 683 6024",hotlineIntl:"+63 949 683 6024",hotlineHref:"tel:09496836024"});export{e as C};
