@@ -138,6 +138,8 @@ export function ConfirmationPage({ confirmationState, onNavigate }: Confirmation
 
         <aside data-paper="" className="share-confirm__colophon">
           <div className="share-confirm__colophon-seals">
+            <Seal name="doh" size="colophon" alt="Department of Health" />
+            <Seal name="philnos" size="colophon" alt="PhilNOS" />
             <Seal name="share" size="colophon" alt={t('seal.shareAlt')} />
             <Seal name="spmc" size="colophon" alt={t('seal.spmcAlt')} />
           </div>

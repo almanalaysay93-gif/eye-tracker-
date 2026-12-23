@@ -15,6 +15,8 @@ export function S7BackPage({ t, lang, onNavigate }: SceneProps) {
         <div className="pc-tier pc-folio pc-s7__text" data-tier="2">
           <span className="pc-folio__stock" aria-hidden="true" />
           <div className="pc-piece pc-s7__seals">
+            <Seal name="doh" alt="Department of Health" size="colophon" />
+            <Seal name="philnos" alt="PhilNOS, Philippine Network for Organ Sharing" size="colophon" />
             <Seal name="spmc" alt="Southern Philippines Medical Center" size="colophon" />
             <Seal name="share" alt="SHARE" size="colophon" />
           </div>

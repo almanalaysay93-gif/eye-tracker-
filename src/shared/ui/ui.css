@@ -805,6 +805,9 @@ h2.share-headline {
 @media (width < 500px) {
   .share-topbar__nameplate { flex-direction: column; align-items: start; gap: var(--space-1); }
   .share-topbar__wordmark { font-size: 1.24em; }
+  /* Four seals (DOH, PhilNOS, SPMC, SHARE) must fit beside the nameplate. */
+  .share-topbar__brand { gap: var(--space-1); }
+  .share-seal--masthead { --seal-size: calc(var(--space-8) + var(--space-2)); }
 }
 @media (min-width: 768px) and (max-width: 960px) {
   .share-seal--masthead { --seal-size: var(--space-16); }

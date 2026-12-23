@@ -472,6 +472,11 @@
   gap: var(--space-2);
 }
 
+/* Four seals: below 768px they move under the title so it keeps full width. */
+@media (width < 768px) {
+  .share-refer__title-row { flex-direction: column; align-items: flex-start; }
+}
+
 .share-refer__title {
   font-family: var(--font-display);
   font-weight: var(--weight-display-strong);

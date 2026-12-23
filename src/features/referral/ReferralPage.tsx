@@ -165,6 +165,8 @@ export function ReferralPage({ onNavigate }: ReferralPageProps) {
           <div className="share-refer__title-row">
             <h1 className="share-refer__title">{t('refer.title')}</h1>
             <span className="share-refer__seals">
+              <Seal name="doh" size="refer" alt="Department of Health" />
+              <Seal name="philnos" size="refer" alt="PhilNOS" />
               <Seal name="share" size="refer" alt={t('seal.shareAlt')} />
               <Seal name="spmc" size="refer" alt={t('seal.spmcAlt')} />
             </span>

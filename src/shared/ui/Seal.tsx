@@ -1,6 +1,6 @@
 import { withBase } from '../config/basePath';
 
-export type SealName = 'share' | 'spmc';
+export type SealName = 'doh' | 'philnos' | 'share' | 'spmc';
 
 export interface SealProps {
   readonly name: SealName;
@@ -12,6 +12,8 @@ export interface SealProps {
 }
 
 const INTRINSIC: Record<SealName, { readonly width: number; readonly height: number }> = {
+  doh: { width: 104, height: 104 },
+  philnos: { width: 104, height: 61 },
   share: { width: 104, height: 104 },
   spmc: { width: 91, height: 120 },
 };

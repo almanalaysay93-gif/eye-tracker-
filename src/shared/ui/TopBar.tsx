@@ -115,6 +115,8 @@ export function TopBar({ currentPath, onNavigate }: TopBarProps) {
           aria-label={t('topbar.brandAriaLabel')}
           onClick={(e) => handleInternalLink(e, '/')}
         >
+          <Seal name="doh" size="masthead" alt="" />
+          <Seal name="philnos" size="masthead" alt="" />
           <Seal name="spmc" size="masthead" alt="" />
           <Seal name="share" size="masthead" alt="" />
           <span className="share-topbar__nameplate" aria-hidden="true">
