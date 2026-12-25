@@ -8,8 +8,8 @@ import { readMotionTokens } from './tokens';
 /**
  * Scroll-system core (SC-2.1.0 section 6, T012 to T014).
  * One Lenis, one owner. ScrollTrigger is the only progress source.
- * gsap.matchMedia rebuilds every trigger when the page crosses --breakpoint-pin (R11)
- * and serves the reduced path when prefers-reduced-motion is set.
+ * Scenes never pin: every width scrolls as one long page, so no scroll is spent on empty space.
+ * gsap.matchMedia serves the reduced path when prefers-reduced-motion is set.
  */
 export interface ScrollSystem {
   readonly scrollToScene: (scene: HTMLElement) => void;
@@ -28,19 +28,17 @@ export function createScrollSystem(root: HTMLElement, opts: ScrollSystemOptions 
     registered = true;
   }
 
-  const bp = readMotionTokens().breakpointPinPx;
   let lenis: Lenis | null = null;
   let handles: SceneHandle[] = [];
   const mm = gsap.matchMedia();
 
   mm.add(
     {
-      pin: `(min-width: ${bp}px) and (prefers-reduced-motion: no-preference)`,
-      phone: `(max-width: ${bp - 0.02}px) and (prefers-reduced-motion: no-preference)`,
+      motion: '(prefers-reduced-motion: no-preference)',
       reduce: '(prefers-reduced-motion: reduce)',
     },
     (ctx) => {
-      const { pin, reduce } = ctx.conditions as { pin: boolean; phone: boolean; reduce: boolean };
+      const { reduce } = ctx.conditions as { motion: boolean; reduce: boolean };
       if (reduce) {
         applyReducedState(root);
         handles = [];
@@ -51,7 +49,6 @@ export function createScrollSystem(root: HTMLElement, opts: ScrollSystemOptions 
       const scenes = Array.from(root.querySelectorAll<HTMLElement>('.pc-scene'));
       handles = scenes.map((scene) =>
         buildScene(scene, {
-          mode: pin ? 'pinned' : 'phone',
           tokens,
           onProgress: scene.dataset.scene === 's1' ? opts.onHeroProgress : undefined,
         }),
@@ -68,23 +65,9 @@ export function createScrollSystem(root: HTMLElement, opts: ScrollSystemOptions 
       const dove = root.querySelector<HTMLElement>('[data-dove]');
       const stopDove = dove ? createDoveFollower(dove, tokens, handles) : () => undefined;
 
-      // Keyboard: tabbing into a pinned scene scrolls it to the assembled state.
-      const onFocusIn = (event: FocusEvent) => {
-        const el = event.target as Element | null;
-        // Keyboard focus only: a pointer press must not move the page under the pointer.
-        if (!el || !el.matches(':focus-visible')) return;
-        const scene = el.closest<HTMLElement>('.pc-scene');
-        const from = (event.relatedTarget as Element | null)?.closest('.pc-scene');
-        if (!scene || scene === from) return;
-        const handle = handles.find((h) => h.scene === scene);
-        if (handle?.pinned) instance.scrollTo(assembledY(handle), { immediate: true });
-      };
-      root.addEventListener('focusin', onFocusIn);
-
       ScrollTrigger.refresh();
 
       return () => {
-        root.removeEventListener('focusin', onFocusIn);
         stopDove();
         handles.forEach((h) => h.dispose());
         handles = [];
@@ -105,8 +88,7 @@ export function createScrollSystem(root: HTMLElement, opts: ScrollSystemOptions 
 
   return {
     scrollToScene(scene) {
-      const handle = handles.find((h) => h.scene === scene);
-      const y = handle?.pinned ? assembledY(handle) : sceneTop(scene);
+      const y = sceneTop(scene);
       if (lenis) lenis.scrollTo(y);
       else window.scrollTo({ top: y, behavior: 'auto' });
     },
@@ -115,11 +97,6 @@ export function createScrollSystem(root: HTMLElement, opts: ScrollSystemOptions 
       mm.revert();
     },
   };
-}
-
-function assembledY(handle: SceneHandle): number {
-  const { start, end } = handle.trigger;
-  return start + (end - start) * handle.holdProgress;
 }
 
 function sceneTop(scene: HTMLElement): number {

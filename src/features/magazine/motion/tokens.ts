@@ -15,11 +15,9 @@ export interface MotionTokens {
   readonly petalRotateDeg: number;
   readonly scrub: number;
   readonly doveFlapDistancePx: number;
-  readonly triggerStartPhone: string;
-  readonly triggerEndPhone: string;
-  readonly pinEnd: string;
+  readonly triggerStart: string;
+  readonly triggerEnd: string;
   readonly lenisDuration: number;
-  readonly breakpointPinPx: number;
   readonly routeFadeMs: number;
 }
 
@@ -63,11 +61,9 @@ export function readMotionTokens(root: Element = document.documentElement): Moti
     petalRotateDeg: num(s, '--motion-petal-rotate-max'),
     scrub: num(s, '--motion-scrub'),
     doveFlapDistancePx: lengthPx(s, '--motion-dove-flap-distance'),
-    triggerStartPhone: raw(s, '--motion-trigger-start-phone'),
-    triggerEndPhone: raw(s, '--motion-trigger-end-phone'),
-    pinEnd: raw(s, '--motion-pin-end'),
+    triggerStart: raw(s, '--motion-trigger-start'),
+    triggerEnd: raw(s, '--motion-trigger-end'),
     lenisDuration: num(s, '--motion-lenis-duration'),
-    breakpointPinPx: num(s, '--breakpoint-pin'),
     routeFadeMs: durationMs(s, '--motion-route-fade'),
   };
 }

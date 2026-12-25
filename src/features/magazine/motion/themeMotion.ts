@@ -8,22 +8,16 @@ import type { MotionTokens } from './tokens';
  * Pieces are assembled in plain HTML and CSS. JS adds the start state only when it runs.
  */
 
-export type SceneMode = 'pinned' | 'phone';
 
 export interface SceneHandle {
   readonly scene: HTMLElement;
   readonly trigger: ScrollTrigger;
-  readonly pinned: boolean;
-  /** Timeline progress where the scene is fully assembled. */
-  readonly holdProgress: number;
   readonly dispose: () => void;
 }
 
 /** Normalized timeline windows (fractions of one scene timeline). */
 const ASSEMBLE_END = 0.5;
 const PIECE_IN = 0.2;
-const HOLD_END = 0.7;
-const PIECE_OUT = 0.15;
 
 function piecesOfTier(scene: HTMLElement, tier: number): HTMLElement[] {
   return Array.from(
@@ -52,17 +46,12 @@ function startState(tokens: MotionTokens, tier: number, index: number): gsap.Twe
 const REST: gsap.TweenVars = { x: 0, y: 0, rotation: 0, opacity: 1 };
 
 export interface BuildSceneOptions {
-  readonly mode: SceneMode;
   readonly tokens: MotionTokens;
   readonly onProgress?: (progress: number) => void;
 }
 
 export function buildScene(scene: HTMLElement, opts: BuildSceneOptions): SceneHandle {
   const { tokens } = opts;
-  const neverPin = scene.dataset.pin === 'false';
-  const fits = scene.offsetHeight <= window.innerHeight;
-  const pinned = opts.mode === 'pinned' && !neverPin && fits;
-  const withExit = pinned;
 
   const ordered: Array<{ el: HTMLElement; tier: number }> = [];
   for (let tier = 0; tier <= 3; tier += 1) {
@@ -82,42 +71,31 @@ export function buildScene(scene: HTMLElement, opts: BuildSceneOptions): SceneHa
     tl.fromTo(arrowMask, { scaleX: 0 }, { scaleX: 1, duration: PIECE_IN, ease: 'none' }, ASSEMBLE_END - PIECE_IN);
   }
 
-  if (withExit) {
-    // Disassembly: reverse order, so tape lifts first (SAC-03).
-    const reversed = [...ordered].reverse();
-    const outStagger = Math.min(tokens.stagger, (1 - HOLD_END - PIECE_OUT) / n);
-    reversed.forEach(({ el, tier }, j) => {
-      tl.to(el, { ...startState(tokens, tier, ordered.length - 1 - j), duration: PIECE_OUT }, HOLD_END + j * outStagger);
-    });
-    if (arrowMask) tl.to(arrowMask, { scaleX: 0, duration: PIECE_OUT, ease: 'none' }, HOLD_END);
-  }
-
   // Depth tiers (M-PAR) and stage tilt (M-TILT).
-  const total = withExit ? 1 : ASSEMBLE_END;
+  const total = ASSEMBLE_END;
   scene.querySelectorAll<HTMLElement>('.pc-tier:not([data-fixed])').forEach((tierEl) => {
     const depth = tokens.depth[Number(tierEl.dataset.tier) || 0] ?? 0;
     const travel = depth * tokens.enterMaxPx;
-    tl.fromTo(tierEl, { y: travel }, { y: withExit ? -travel : 0, duration: total, ease: 'none' }, 0);
+    tl.fromTo(tierEl, { y: travel }, { y: 0, duration: total, ease: 'none' }, 0);
   });
   const stage = scene.querySelector<HTMLElement>('.pc-stage');
   if (stage && scene.dataset.tilt !== 'false') {
     tl.fromTo(stage, { rotationX: tokens.tiltMaxDeg }, { rotationX: 0, duration: ASSEMBLE_END, ease: 'none' }, 0);
-    if (withExit) tl.to(stage, { rotationX: -tokens.tiltMaxDeg, duration: 1 - HOLD_END, ease: 'none' }, HOLD_END);
   }
   if (tl.duration() < total) tl.set({}, {}, total);
 
   if (opts.onProgress) {
     const report = opts.onProgress;
-    tl.eventCallback('onUpdate', () => report(withExit ? tl.progress() : tl.progress() * ASSEMBLE_END));
+    tl.eventCallback('onUpdate', () => report(tl.progress() * ASSEMBLE_END));
   }
 
   let held = false;
   const trigger = ScrollTrigger.create({
     trigger: scene,
-    start: pinned ? 'top top' : tokens.triggerStartPhone,
-    end: pinned ? tokens.pinEnd : tokens.triggerEndPhone,
-    pin: pinned,
-    pinSpacing: true,
+    start: tokens.triggerStart,
+    // Clamped, so the last scenes still assemble fully when the page ends before they reach the end mark.
+    // The start is not: the first scene is past its marks at load and must be assembled there.
+    end: `clamp(${tokens.triggerEnd})`,
     invalidateOnRefresh: true,
     onUpdate: (self) => {
       if (held) return;
@@ -127,11 +105,10 @@ export function buildScene(scene: HTMLElement, opts: BuildSceneOptions): SceneHa
   // Back, forward and reload land on the right state with no replay (R11).
   tl.progress(trigger.progress);
 
-  const holdProgress = withExit ? (ASSEMBLE_END + HOLD_END) / 2 : 1;
   const hold = (value: boolean) => {
     held = value;
     gsap.to(tl, {
-      progress: value ? holdProgress : trigger.progress,
+      progress: value ? 1 : trigger.progress,
       duration: tokens.scrub,
       ease: 'none',
       overwrite: true,
@@ -153,7 +130,7 @@ export function buildScene(scene: HTMLElement, opts: BuildSceneOptions): SceneHa
     };
   }
 
-  return { scene, trigger, pinned, holdProgress, dispose };
+  return { scene, trigger, dispose };
 }
 
 /** Sampaguita drift: follows scroll only, never idles (SC-PETAL, SAC-05). */

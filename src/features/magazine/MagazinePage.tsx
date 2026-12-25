@@ -162,20 +162,32 @@ export function MagazinePage({ onNavigate, restoreScroll = false }: MagazinePage
     void import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => ScrollTrigger.refresh());
   }, [language]);
 
-  // Current scene for the round nav and contents panel.
+  // Current scene for the round nav and contents panel: the last one to pass a line near the top.
+  // Scenes can be shorter than half the window, so the window centre would skip some.
   useEffect(() => {
     const root = rootRef.current;
-    if (!root || typeof IntersectionObserver === 'undefined') return undefined;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) setActive((entry.target as HTMLElement).dataset.scene as SceneId);
-        }
-      },
-      { rootMargin: '-50% 0px -50% 0px' },
-    );
-    root.querySelectorAll('.pc-scene').forEach((scene) => observer.observe(scene));
-    return () => observer.disconnect();
+    if (!root) return undefined;
+    const scenes = Array.from(root.querySelectorAll<HTMLElement>('.pc-scene'));
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const line = window.innerHeight * 0.3;
+      const passed = scenes.filter((scene) => scene.getBoundingClientRect().top <= line);
+      const current = atEnd ? scenes[scenes.length - 1] : (passed[passed.length - 1] ?? scenes[0]);
+      if (current) setActive(current.dataset.scene as SceneId);
+    };
+    const queue = () => {
+      if (!frame) frame = requestAnimationFrame(update);
+    };
+    queue();
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', queue);
+      window.removeEventListener('resize', queue);
+    };
   }, []);
 
   const goToScene = useCallback((id: SceneId) => {

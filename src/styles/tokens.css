@@ -338,11 +338,9 @@
   --motion-route-fade: 300ms;
   --motion-scrub: 0.6;
   --motion-dove-flap-distance: 25vh;
-  --motion-trigger-start-phone: top 85%;
-  --motion-trigger-end-phone: top 35%;
-  --motion-pin-end: +=150%;
+  --motion-trigger-start: top 85%;
+  --motion-trigger-end: top 35%;
   --motion-lenis-duration: 1.1;
-  --breakpoint-pin: 768px;
   --eye-triangle-max: 20000;
   --eye-dpr-max: 2;
 }

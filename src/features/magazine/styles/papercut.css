@@ -29,8 +29,8 @@ html.lenis body {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: 100dvh;
-  padding-block: var(--space-12);
+  /* Sections are as tall as their content, at every width. */
+  padding-block: var(--space-8);
   padding-inline: var(--page-pad-inline);
   overflow-x: clip;
   perspective: var(--perspective-stage);
@@ -430,10 +430,6 @@ html.lenis body {
 
 /* ---- Tablet and up: grid layouts ---- */
 @media (min-width: 768px) {
-  .pc-scene {
-    padding-top: calc(var(--height-masthead-band) + var(--space-6));
-    padding-bottom: var(--space-8);
-  }
   .pc-s1__title { max-width: none; }
   .pc-s2 .pc-stage,
   .pc-s5 .pc-stage,
@@ -455,6 +451,10 @@ html.lenis body {
     top: calc(var(--height-masthead-band) + var(--space-12));
   }
   .pc-myth { grid-template-columns: 2fr 3fr; }
+}
+/* Narrow tablets: the myth cards need the wider share, or long words break. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .pc-s4 .pc-stage { grid-template-columns: 1fr 2fr; }
 }
 
 /* ---- Round nav (spec section 6 Nav, UT-NAV) ---- */
@@ -692,7 +692,7 @@ html:has(.pc-round-nav) { scroll-padding-bottom: calc(var(--touch-target-min) + 
 .pc-dove__svg { filter: drop-shadow(var(--shadow-torn-edge)); }
 @media (width < 768px) {
   .pc-dove { transform: translate3d(2.5vw, max(68px, 9vh), 0); }
-  .pc-s1 { padding-block: var(--space-4) var(--space-16); }
+  .pc-s1 { padding-block: var(--space-4) var(--space-8); }
   .pc-s1__eye { margin-block: var(--space-6) var(--space-2); }
   .pc-s1__plate { padding: var(--space-4); }
   .pc-s1__title { max-width: none; }
