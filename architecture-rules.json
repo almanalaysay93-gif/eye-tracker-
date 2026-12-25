@@ -1,0 +1,68 @@
+{
+  "featureRoot": "src/features",
+  "sharedRoots": ["src/shared"],
+  "compositionRoots": ["src/app"],
+  "pathAliases": {
+    "@app/*": "src/app/*",
+    "@features/*": "src/features/*",
+    "@shared/*": "src/shared/*",
+    "@styles/*": "src/styles/*"
+  },
+  "publicEntrypoints": [
+    "src/features/confirmation/index.ts",
+    "src/features/legal/index.ts",
+    "src/features/magazine/index.ts",
+    "src/features/referral/index.ts"
+  ],
+  "dependencyDirection": {
+    "src/app/**": ["src/app/**", "src/features/**", "src/shared/**", "src/styles/**"],
+    "src/features/**": ["src/features/**", "src/shared/**", "src/styles/**"],
+    "src/shared/**": ["src/shared/**", "src/styles/**"]
+  },
+  "forbidCrossFeatureImports": true,
+  "forbidDeepFeatureImports": true,
+  "forbidSharedToFeatureImports": true,
+  "forbidSharedToAppImports": true,
+  "forbidServerImportInClient": true,
+  "forbidCycles": true,
+  "serverOnly": ["apps-script/**"],
+  "publicClientEnvAllowlist": [
+    "VITE_APPS_SCRIPT_URL",
+    "VITE_SENTRY_DSN",
+    "VITE_FLAG_THREE_WEBGL",
+    "VITE_FLAG_GLIMMER_ANIMATION",
+    "VITE_FLAG_OFFLINE_SYNC_QUEUE",
+    "VITE_FLAG_SENTRY_INGEST"
+  ],
+  "forbiddenClientBundlePatterns": ["SENTRY_AUTH_TOKEN", "@gmail.com", "@yahoo.com", "@spmcdvo.net"],
+  "bundleIsolation": {
+    "three": {
+      "package": "three",
+      "allowedImporters": ["src/features/magazine/webgl/**"],
+      "forbiddenRoutes": ["/refer", "/thank-you"]
+    },
+    "react-hook-form": {
+      "package": "react-hook-form",
+      "allowedImporters": ["src/features/referral/**"],
+      "forbiddenRoutes": ["/", "/thank-you"]
+    }
+  },
+  "tokens": {
+    "definitions": ["src/styles/tokens.css"],
+    "consumers": ["src/app/**", "src/features/**", "src/shared/**"],
+    "runtimeTokenBridge": {
+      "module": "src/shared/theme/readThemeTokens.ts",
+      "mechanism": "getComputedStyle(",
+      "consumers": ["src/features/magazine/webgl/**"]
+    },
+    "forbidHardcodedColors": true,
+    "forbidHardcodedSpacing": true,
+    "forbiddenColorRegexes": ["#[0-9a-fA-F]{3,8}\\b", "\\brgba?\\(", "\\bhsla?\\("],
+    "forbiddenSpacingProperties": [
+      "margin", "margin-top", "margin-right", "margin-bottom", "margin-left", "margin-block", "margin-inline",
+      "padding", "padding-top", "padding-right", "padding-bottom", "padding-left", "padding-block", "padding-inline",
+      "gap", "row-gap", "column-gap"
+    ],
+    "allowedLiteralStructuralValues": ["auto", "0", "100%", "50%"]
+  }
+}
