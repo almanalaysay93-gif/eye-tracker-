@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you
 
-Sitemap: https://almanalaysay93-gif.github.io/eye-tracker-/sitemap.xml
+Sitemap: __SITE_URL__/sitemap.xml
