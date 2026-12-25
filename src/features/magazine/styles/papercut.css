@@ -407,11 +407,17 @@ html.lenis body {
 .pc-print--family { scale: 1.12; }
 .pc-print--sight { scale: 1.12; }
 .pc-s5__art, .pc-s7__art, .pc-s3__art, .pc-s2__art, .pc-s6__art { min-width: 0; }
+/* Four seals: 2 x 2 until the column fits one row. Tracks may shrink, so the row never widens the folio. */
 .pc-s7__seals {
-
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, var(--size-seal-colophon)));
   gap: var(--space-4);
   align-items: center;
+  justify-items: center;
+}
+.pc-s7__seals .share-seal { max-width: 100%; }
+@media (min-width: 1024px) {
+  .pc-s7__seals { grid-template-columns: repeat(4, minmax(0, var(--size-seal-colophon))); }
 }
 .pc-s7__closing {
   font-family: var(--font-display);
@@ -501,6 +507,21 @@ html.lenis body {
   .pc-round:not([aria-disabled='true']):hover {
     box-shadow: 0 0 0 var(--focus-ring-width) var(--color-ink-deep-mid);
   }
+}
+
+/* Phones: text fills the full width, so the nav docks in an opaque bar instead of floating over it. */
+@media (width < 768px) {
+  .pc-round-nav {
+    right: 0;
+    bottom: 0;
+    left: 0;
+    justify-content: center;
+    padding: var(--space-2) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));
+    background: var(--color-paper-cream);
+    border-top: 1px solid var(--color-ink-deep);
+  }
+  .pc-page { padding-bottom: calc(var(--touch-target-min) + var(--space-6) + env(safe-area-inset-bottom, 0px)); }
+  html:has(.pc-round-nav) { scroll-padding-bottom: calc(var(--touch-target-min) + var(--space-8)); }
 }
 
 /* ---- Contents panel (UT-PANEL) ---- */
