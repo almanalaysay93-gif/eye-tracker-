@@ -3,8 +3,9 @@
  *   npm run release          build, prerender, verify
  *   npm run release:deploy   the same, then push dist/ to gh-pages
  *
- * The referral form cannot send without VITE_APPS_SCRIPT_URL. It lives in .env.production, and this
- * script stops if it is missing from the settings or from the finished build.
+ * The referral form cannot send without VITE_APPS_SCRIPT_URL. The address is kept out of the repo on
+ * purpose. This script takes it from .env.local or the environment, else from the live site
+ * (origin/gh-pages), and stops if it finds none.
  */
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -30,10 +31,21 @@ function readEnv(file) {
   );
 }
 
+function liveEndpoint() {
+  git('fetch', '--quiet', 'origin', '+refs/heads/gh-pages:refs/remotes/origin/gh-pages');
+  const files = git('ls-tree', '-r', '--name-only', 'origin/gh-pages', 'assets/').split('\n').filter((f) => f.endsWith('.js'));
+  for (const file of files) {
+    const hit = git('show', `origin/gh-pages:${file}`).match(ENDPOINT);
+    if (hit) return hit[0];
+  }
+  return '';
+}
+
 if (DEPLOY && git('status', '--porcelain')) throw new Error('Commit your changes before deploying.');
 
-const env = { ...readEnv('.env.production'), ...readEnv('.env.local') };
+const env = { ...readEnv('.env.example'), ...readEnv('.env.local') };
 for (const key of Object.keys(env)) if (process.env[key]) env[key] = process.env[key];
+env.VITE_APPS_SCRIPT_URL ||= liveEndpoint();
 if (!ENDPOINT.test(env.VITE_APPS_SCRIPT_URL ?? '')) throw new Error('VITE_APPS_SCRIPT_URL is missing. Referrals could not be sent.');
 
 execFileSync(process.execPath, [path.join(ROOT, 'node_modules/vite/bin/vite.js'), 'build'], {
