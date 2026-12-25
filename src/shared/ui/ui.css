@@ -485,7 +485,10 @@
   }
 
   .share-seal--masthead { --seal-size: var(--size-seal-masthead); }
+}
 
+/* Four seals and the nameplate leave no room for the nav until 1200px. Below that the menu holds it. */
+@media (min-width: 1200px) {
   .share-topbar__issue,
   .share-topbar__actions {
     display: inline-flex;

@@ -16,7 +16,8 @@ html.lenis body {
 
 .pc-page {
   position: relative;
-  padding-bottom: calc(var(--touch-target-min) + var(--space-8));
+  /* Clears the docked nav bar. */
+  padding-bottom: calc(var(--touch-target-min) + var(--space-8) + env(safe-area-inset-bottom, 0px));
   background-color: var(--surface-page);
   color: var(--text-default);
   font-family: var(--font-sans);
@@ -458,13 +459,18 @@ html.lenis body {
 
 /* ---- Round nav (spec section 6 Nav, UT-NAV) ---- */
 .pc-round-nav {
+  /* Opaque docked bar at every width: a floating nav covers scene text while scrolling. */
   position: fixed;
-  right: var(--space-4);
-  bottom: var(--space-4);
+  inset: auto 0 0;
   z-index: var(--z-topbar);
   display: flex;
+  justify-content: center;
   gap: var(--space-2);
+  padding: var(--space-2) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));
+  background: var(--color-paper-cream);
+  border-top: var(--border-hairline) solid var(--color-ink-deep);
 }
+html:has(.pc-round-nav) { scroll-padding-bottom: calc(var(--touch-target-min) + var(--space-8)); }
 .pc-progress {
   align-self: center;
   padding: var(--space-1) var(--space-2);
@@ -507,21 +513,6 @@ html.lenis body {
   .pc-round:not([aria-disabled='true']):hover {
     box-shadow: 0 0 0 var(--focus-ring-width) var(--color-ink-deep-mid);
   }
-}
-
-/* Phones: text fills the full width, so the nav docks in an opaque bar instead of floating over it. */
-@media (width < 768px) {
-  .pc-round-nav {
-    right: 0;
-    bottom: 0;
-    left: 0;
-    justify-content: center;
-    padding: var(--space-2) var(--space-4) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));
-    background: var(--color-paper-cream);
-    border-top: 1px solid var(--color-ink-deep);
-  }
-  .pc-page { padding-bottom: calc(var(--touch-target-min) + var(--space-6) + env(safe-area-inset-bottom, 0px)); }
-  html:has(.pc-round-nav) { scroll-padding-bottom: calc(var(--touch-target-min) + var(--space-8)); }
 }
 
 /* ---- Contents panel (UT-PANEL) ---- */

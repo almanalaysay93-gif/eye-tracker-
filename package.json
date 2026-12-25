@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "release": "node scripts/release.mjs",
+    "release:deploy": "node scripts/release.mjs --deploy",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "lint:architecture": "node scripts/lint-architecture.mjs",
